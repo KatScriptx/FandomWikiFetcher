@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
 
 env:
-  WIKI_URL: " https://stealanegg.fandom.com"
+  WIKI_URL: "https://stealanegg.fandom.com"
 
 permissions:
   contents: write
