@@ -1,0 +1,61 @@
+name: Download Fandom Wiki Images
+on:
+  workflow_dispatch:
+
+env:
+  WIKI_URL: " https://stealanegg.fandom.com"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser-impersonating fetcher
+        run: pip install curl_cffi
+      - name: Download all wiki images
+        run: |
+          python3 -c '
+          from curl_cffi import requests
+          import os, time, urllib.parse
+
+          os.makedirs("wiki_images", exist_ok=True)
+          base_url = os.environ["WIKI_URL"].rstrip("/") + "/api.php"
+
+          aicontinue = ""
+          all_images = []
+          while True:
+              url = f"{base_url}?action=query&list=allimages&ailimit=500&format=json&aicontinue={urllib.parse.quote(aicontinue)}"
+              resp = requests.get(url, impersonate="chrome")
+              resp.raise_for_status()
+              data = resp.json()
+              all_images.extend(data["query"]["allimages"])
+              if "continue" in data:
+                  aicontinue = data["continue"]["aicontinue"]
+              else:
+                  break
+
+          print(f"Found {len(all_images)} images. Downloading...")
+
+          for img in all_images:
+              name = img["name"]
+              img_url = img["url"]
+              safe_name = "".join(c if c.isalnum() or c in "._-" else "_" for c in name)
+              try:
+                  r = requests.get(img_url, impersonate="chrome", timeout=15)
+                  if r.status_code == 200:
+                      with open(f"wiki_images/{safe_name}", "wb") as f:
+                          f.write(r.content)
+              except Exception as e:
+                  print(f"Failed {name}: {e}")
+              time.sleep(0.2)
+          '
+      - name: Save images to repository
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add wiki_images/
+          git commit -m "Download wiki images" || exit 0
+          git push
