@@ -1,0 +1,358 @@
+=== Bronto ===
+{{Detail
+|pet_image=Bronto.png
+|pet_name=Bronto
+|egg_image=Bronto Egg.png
+|egg_name=Bronto Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Prehistoric]]
+|mps=$1.5M/s
+|reward=+300k Speed, $150m
+|grow_time=11m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== Brr Brr Patapim ===
+{{Detail
+|pet_image=Brr_Brr_Patapim.png
+|pet_name=Brr Brr Patapim
+|egg_image=Brr Brr Patapim Egg.png
+|egg_name=Brr Brr Patapim Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Forest]]
+|mps=$1.8K/s
+|reward=+1k Speed, $180k
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Bubblelord ===
+{{Detail
+|pet_image=Bubblelord.png
+|pet_name=Bubblelord
+|egg_image=Bubblelord Egg.png
+|egg_name=Bubblelord Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Halloween Dimension
+|mps=$5.4K/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Burnin' Shell ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=}}
+[[Category:Pets]]
+
+=== Burrowing Owl ===
+{{Detail
+|pet_image=Burrowing Owl.png
+|pet_name=Burrowing Owl
+|egg_image=Burrowing Owl Egg.png
+|egg_name=Burrowing Owl Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Forest]]
+|mps=$35/s
+|grow_time=40s
+|reward=+560 Speed, $3.5k}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Camel ===
+{{Detail
+|pet_image=Camel.png
+|pet_name=Camel
+|egg_image=Camel Egg.png
+|egg_name=Camel Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Desert]]
+|mps=$75/s
+|reward=+9k Speed, $7.5k
+|grow_time=45s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Candlefang ===
+{{Detail
+|pet_image=Candlefang.webp
+|pet_name=Candlefang
+|egg_image=Candlefang Egg.webp
+|egg_name=Candlefang Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Halloween Dimension
+|mps=$225K/s
+|reward=$22.5M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Candy Corn ===
+{{Detail
+|pet_image=Candy Corn.webp
+|pet_name=Candy Corn
+|egg_image=Halloween Dimension Egg.png
+|egg_name=Halloween Dimension Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Halloween Dimension
+|mps=$17.5K/s
+|reward=$1.7M
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Catfish ===
+{{Detail
+|pet_image=Catfish.png
+|pet_name=Catfish
+|egg_image=Catfish Egg.png
+|egg_name=Catfish Egg
+|description=
+|rarity=Uncommon
+|rarity_class=uncommon
+|biome=[[Lake]]
+|mps=$12/s
+|reward=+2.5k Speed, $1.2k
+|grow_time=30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Celestial Sunlion ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Celestial Sunlion|egg_name=Celestial Sunlion Egg|rarity=Eternal|biome=[[Enchanted Forest]]|mps=$2B/s|reward=+120M Speed, $200B|rarity_class=eternal}}
+
+=== Centapede ===
+{{Detail
+|pet_image=Centapede.png
+|pet_name=Centapede
+|egg_image=Centapede Egg.png
+|egg_name=Centapede Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Cosmic]]
+|mps=$1.5K/s
+|reward=+960k Speed, $150k
+|grow_time=2m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+=== Centaur ===
+{{Detail
+|pet_image=Centaur.png
+|pet_name=Centaur
+|egg_image=Centaur Egg.png
+|egg_name=Centaur Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Angels & Demons]]
+|mps=$350M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Angels & Demons]]
+
+=== Cerberus ===
+{{Detail
+|pet_image=Cerberus.png
+|pet_name=Cerberus
+|egg_image=Cerberus Egg.png
+|egg_name=Cerberus Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Volcano]]
+|mps=$8M/s
+|reward=+42k Speed, $800m
+|grow_time=2h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Cherry Blossom ===
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Cherry Blossom.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Cherry Blossom</div>
+<div class="sae-zone-sub">'''Cherry Blossom''' is a biome in ''Steal an Egg'' located beyond [[Cosmic]], featuring a Japanese-inspired environment with sakura trees and drifting petals.
+This biome was added with the blossom mutation only being able in an event and now by buying it from slick rick. The recommended speed to reach this zone is of 2.5 b. The Divine of the zone is the Kitsune who gives 1.8 b/s and the guardian is the Oni Tiger an eternal that's also in the game giving 600 m/s
+</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">2,500,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Cherry Blossom Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:CherryBlossomGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Cherry Blossom Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Crane" data-rarity="Epic" data-mps="$4K/s" data-rewards="Unconfirmed">[[Crane| ]][[File:Crane.png|link=]]<div class="sae-items-name">Crane</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Salamander" data-rarity="Legendary" data-mps="$74K/s" data-rewards="Unconfirmed">[[Salamander| ]][[File:Salamander.png|link=]]<div class="sae-items-name">Salamander</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Red Panda" data-rarity="Mythic" data-mps="$450K/s" data-rewards="Unconfirmed">[[Red Panda| ]][[File:Red_Panda.png|link=]]<div class="sae-items-name">Red Panda</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Snowy Owl" data-rarity="Cosmic" data-mps="$7.5M/s" data-rewards="Unconfirmed">[[Snowy Owl| ]][[File:Snowy_Owl.png|link=]]<div class="sae-items-name">Snowy Owl</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Koi" data-rarity="Cosmic" data-mps="$12M/s" data-rewards="Unconfirmed">[[Koi| ]][[File:Koi.png|link=]]<div class="sae-items-name">Koi</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Stag" data-rarity="Secret" data-mps="$145M/s" data-rewards="Unconfirmed">[[Stag| ]][[File:Stag.png|link=]]<div class="sae-items-name">Stag</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Oni Tiger" data-rarity="Eternal" data-mps="$600M/s" data-rewards="Unconfirmed">[[Oni Tiger| ]][[File:Oni Tiger.png|link=]]<div class="sae-items-name">Oni Tiger</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Kitsune" data-rarity="Divine" data-mps="$1.8B/s" data-rewards="Unconfirmed">[[Kitsune| ]][[File:Kitsune.png|link=]]<div class="sae-items-name">Kitsune</div></div>
+</div>
+</div></div>
+[[Category:Biomes]]
+
+=== Chicken ===
+[[Category:Pets]]
+
+The chicken is a pet that is found in the forest biome it is based on the chicken guardian that is also in the forest biome. It is the worst pet in steal an egg and it is also the tutorial pet. It is same as the boss chicken in forest biome, except the eye color.
+
+=== Chillin Chilli ===
+{{Detail
+|pet_image=Chillin_Chilli.png
+|pet_name=Chillin Chilli
+|egg_image=Chillin Chilli Egg.png
+|egg_name=Chillin Chilli Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Volcano]]
+|mps=$55K/s
+|reward=+33k Speed, $5.5m
+|grow_time=7m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Chimpanzee ===
+{{Detail
+|pet_image=Chimpanzee.png
+|pet_name=Chimpanzee
+|egg_image=Chimpanzee Egg.png
+|egg_name=Chimpanzee Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Jungle]]
+|mps=$90/s
+|reward=+7.2k Speed, $9k
+|grow_time=30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Cinemaup V1 ===
+#REDIRECT [[Help:Cinemaup V1]]
+
+=== Citadel Snail 007 ===
+{{Detail
+|pet_image=Citadel Snail.png
+|pet_name=Citadel Snail #007
+|egg_image=Citadel Snail Egg.png
+|egg_name=Citadel Snail #007 Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=
+|mps=$12.5M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Cloudcurler ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+

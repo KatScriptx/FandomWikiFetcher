@@ -1,0 +1,413 @@
+=== Codes ===
+#REDIRECT [[User:Codes]]
+
+=== Coffin Crawler ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=.}}
+[[Category:Pets]]
+
+=== Cornuclaw ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Cosmic ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Cosmic.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Cosmic</div>
+<div class="sae-zone-sub">'''Cosmic''' is a cosmo themed biome.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">700,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Cosmic Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:CosmicGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Cosmic Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Centapede" data-rarity="Epic" data-mps="$1.5K/s" data-rewards="+960K Speed, $150K">[[Centapede| ]][[File:Centapede.png|link=]]<div class="sae-items-name">Centapede</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Cosmic Gecko" data-rarity="Legendary" data-mps="$30K/s" data-rewards="+1M Speed, $3M">[[Cosmic Gecko| ]][[File:Cosmic Gecko.png|link=]]<div class="sae-items-name">Cosmic Gecko</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Cosmic Gorilla" data-rarity="Mythic" data-mps="$180K/s" data-rewards="+1.2M Speed, $18M">[[Cosmic Gorilla| ]][[File:Cosmic Gorilla.png|link=]]<div class="sae-items-name">Cosmic Gorilla</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="La Vacca Saturno Saturnita" data-rarity="Cosmic" data-mps="$2.2M/s" data-rewards="+1.3M Speed">[[La Vacca Saturno Saturnita| ]][[File:La Vacca Saturno Saturnita.png|link=]]<div class="sae-items-name">La Vacca Saturno Saturnita</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Cosmic Dragon" data-rarity="Secret" data-mps="$60M/s" data-rewards="+1.4M Speed, $6B">[[Cosmic Dragon| ]][[File:Cosmic Dragon.png|link=]]<div class="sae-items-name">Cosmic Dragon</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Cosmic Skeleton Boss" data-rarity="Secret" data-mps="$45M/s" data-rewards="+1.6M Speed, $4.5B">[[Cosmic Skeleton Boss| ]][[File:Cosmic Skeleton Boss.png|link=]]<div class="sae-items-name">Cosmic Skeleton Boss</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Eternal Lunar Dragon" data-rarity="Eternal" data-mps="$250M/s" data-rewards="+1.9M Speed, $25B">[[Eternal Lunar Dragon| ]][[File:Eternal Lunar Dragon.png|link=]]<div class="sae-items-name">Eternal Lunar Dragon</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Unicorn" data-rarity="Divine" data-mps="$1B/s" data-rewards="+2.4M Speed, $100B">[[Unicorn| ]][[File:Unicorn.png|link=]]<div class="sae-items-name">Unicorn</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== Cosmic Dragon ===
+{{Detail
+|pet_image=Cosmic_Dragon.png
+|pet_name=Cosmic Dragon
+|egg_image=Cosmic Dragon Egg.png
+|egg_name=Cosmic Dragon Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Cosmic]]
+|mps=$60M/s
+|reward=+1.4m Speed, $6b
+|grow_time=3h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+=== Cosmic Gecko ===
+{{Detail
+|pet_image=Cosmic Gecko.png
+|pet_name=Cosmic Gecko
+|egg_image=Cosmic Gecko Egg.png
+|egg_name=Cosmic Gecko Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Cosmic]]
+|mps=$30K/s
+|reward=+1m Speed, $3m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+=== Cosmic Gorilla ===
+{{Detail
+|pet_image=Cosmic_Gorilla.png
+|pet_name=Cosmic Gorilla
+|egg_image=Cosmic Gorilla Egg.png
+|egg_name=Cosmic Gorilla Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Cosmic]]
+|mps=$180K/s
+|reward=+1.2m Speed, $18m
+|grow_time=7m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+=== Cosmic Skeleton Boss ===
+{{Detail
+|pet_image=Cosmic_Skeleton_Boss.png
+|pet_name=Cosmic Skeleton Boss
+|egg_image=Cosmic Skeleton Boss Egg.png
+|egg_name=Cosmic Skeleton Boss Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Cosmic]]
+|mps=$45M/s
+|reward=+1.6m Speed, $4.5b
+|grow_time=2h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+==Appearance ==
+The Cosmic Skeleton Boss features an angry black skull with white eyes. The body is quite thick, and it has white glowing furs on its chest. (many people also don't realise that the Cosmic Skeleton Boss has a small tail)
+
+== Strategies ==
+It is recommended that the player has '''MORE THAN''' 700M speed to attempt to acquire this egg. A server announcement is made on top of the players screen as the egg spawns. The player should ideally be the first one to arrive at the egg nest, and steal the egg as fast as possible to avoid being attacked by other players. The player can also use the bat to knock out other players before stealing the egg.
+
+== Trivia ==
+* Coincidentally, the boss of the [[Cosmic]] biome is also the Cosmic Skeleton Boss.
+*This is the 2nd best secret that a player can acquire inside of the Cosmic biome.
+*The Cosmic guardian can eventually go way ahead of the player and then knock them out from the front. This could potentially be a game bug
+*
+
+=== Crane ===
+{{Detail
+|pet_image=Crane.png
+|pet_name=Crane
+|egg_image=Crane Egg.png
+|egg_name=Crane Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Cherry Blossom]]
+|mps=$4K/s
+|reward=+2.7m Speed, $400k
+|grow_time=3m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Crawler ===
+{{Detail
+|pet_image=Crawler.png
+|pet_name=Crawler
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$1.5M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Crocodile ===
+{{Detail
+|pet_image=Crocodile.png
+|pet_name=Crocodile
+|egg_image=Crocodile Egg.png
+|egg_name=Crocodile Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Jungle]]
+|mps=$420/s
+|reward=+9k Speed, $42k
+|grow_time=1m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Crocodon ===
+{{Detail
+|pet_image=Crocodon.png
+|pet_name=Crocodon
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$30M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Crowshade ===
+{{Detail
+|pet_image=Crowshade.webp
+|pet_name=Crowshade
+|egg_image=Crowshade Egg.webp
+|egg_name=Crowshade Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Halloween Dimension
+|mps=$4.5M/s
+|reward=$450M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Crusabull ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Crustacia ===
+{{Detail
+|pet_image=Crustacia.png
+|pet_name=Crustacia
+|egg_image=Crustacia Egg.png
+|egg_name=Crustacia Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Titan Temple]]
+|mps=$130K/s
+|reward=+2.7m Speed, $13m
+|grow_time=6m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Cthulhu ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Cursed Monarch ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Darkhowl ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Demon Hound ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Demon Hound.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Demon Hound}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Demon Hound Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Demon Hound Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|cosmic}}}">{{{rarity|Cosmic}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|[[Angels & Demons]]}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$25m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+20m speed, $2.5b}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">20m</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== Desert ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Desert.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Desert</div>
+<div class="sae-zone-sub">'''Desert''' is the third biome. It requires significantly more Speed than Lake and introduces stronger Guardians.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">7 Pets</span>
+<span class="sae-zone-chip">10,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Desert Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:DesertGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Desert Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-common" data-name="Jerboa" data-rarity="Common" data-mps="$6/s" data-rewards="+7.2K Speed, $800">[[Jerboa| ]][[File:Jerboa.png|link=]]<div class="sae-items-name">Jerboa</div></div>
+
+<div class="sae-items-card sae-items-rarity-uncommon" data-name="Fennec" data-rarity="Uncommon" data-mps="$18/s" data-rewards="+8.1K Speed, $1.8K">[[Fennec| ]][[File:Fennec.png|link=]]<div class="sae-items-name">Fennec</div></div>
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Camel" data-rarity="Rare" data-mps="$75/s" data-rewards="+9K Speed, $7.5K">[[Camel| ]][[File:Camel.png|link=]]<div class="sae-items-name">Camel</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Tob Tob Tob Tob" data-rarity="Epic" data-mps="$325/s" data-rewards="+9.9K Speed, $32.5K">[[Tob Tobi Tob Tob| ]][[File:Tob Tobi Tob Tob.png|link=]]<div class="sae-items-name">Tob Tobi Tob Tob</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Snake" data-rarity="Legendary" data-mps="$3.6K/s" data-rewards="+10.8K Speed, $360K">[[Snake| ]][[File:Snake.png|link=]]<div class="sae-items-name">Snake</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Sand Spider" data-rarity="Mythic" data-mps="$16K/s" data-rewards="+12.6K Speed, $1.6M">[[Sand Spider| ]][[File:Sand Spider.png|link=]]<div class="sae-items-name">Sand Spider</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Royal Sphinx" data-rarity="Cosmic" data-mps="$280K/s" data-rewards="+18K Speed, $28M">[[Royal Sphinx| ]][[File:Royal Sphinx.png|link=]]<div class="sae-items-name">Royal Sphinx</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+

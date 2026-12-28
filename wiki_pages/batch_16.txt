@@ -1,0 +1,316 @@
+=== Spideron ===
+{{Detail
+|pet_image=Spideron.png
+|pet_name=Spideron
+|egg_image=Spideron Egg.png
+|egg_name=Spideron Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Titan Temple
+|mps=$95K/s
+|reward=+2.7m Speed, $13m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Spiderpig ===
+{{Detail
+|pet_image=Spiderpig.png
+|pet_name=Spiderpig
+|egg_image=Unstable Egg.png
+|egg_name=Unstable Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Unstable Egg
+|mps=$25M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Unstable Egg]]
+
+=== Spike ===
+{{Detail
+|pet_image=Spike.png
+|pet_name=Spike
+|egg_image=Luminous Egg.png
+|egg_name=Luminous Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Luminous Egg
+|mps=$15K/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Luminous Egg]]
+
+=== Spirit Knight ===
+{{Detail
+|pet_image=Spirit Knight.webp
+|pet_name=Spirit Knight
+|egg_image=Spirit Knight Egg.webp
+|egg_name=Spirit Knight Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$3M/s
+|reward=$300M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Spirit Manta ===
+
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png}}
+
+=== Spirit Panda ===
+{{Detail
+|pet_image=SpiritPanda.png
+|pet_name=Spirit Panda
+|egg_image=Spirit Panda Egg.webp
+|egg_name=Spirit Panda Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Enchanted Forest
+|mps=$90M/s
+|reward=$9B
+|grow_time=37min
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Enchanted Forest]]
+
+=== Spirit World Guardian ===
+{{Detail
+|pet_image=Spirit World Guardian.webp
+|pet_name=Spirit World Guardian
+|egg_image=Spirit World Guardian Egg.webp
+|egg_name=Spirit World Guardian Egg
+|description=Fusion only
+|rarity=Divine
+|rarity_class=divine
+|biome=Enchanted Forest
+|mps=$26B/s
+|reward=+120M Speed, $200B
+|grow_time=20h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Enchanted Forest]]
+
+=== Sproutling ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png|pet_name={{PAGENAME}}|egg_image=|egg_name=No egg|description=Acquired from [[Alien Planet]] admin abuse|rarity_class=legendary|rarity=Legendary}}
+
+=== Stacked Turtle ===
+{{Detail
+|pet_image=Stacked Turtle.png
+|pet_name=Stacked Turtle
+|egg_image=Experimental Egg.png
+|egg_name=Experimental Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Experimental Egg
+|mps=$12M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Experimental Egg]]
+
+=== Stag ===
+{{Detail
+|pet_image=Stag.png
+|pet_name=Stag
+|egg_image=Stag Egg.png
+|egg_name=Stag Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Cherry Blossom
+|mps=$145M/s
+|reward=+4.8m Speed, $14.5b
+|grow_time=3h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+[[Category:Rift]]
+
+=== Starry Fox ===
+{{Detail|pet_image=Starry Fox.webp|pet_name=Starry Fox|egg_name=Starry Fox Egg|rarity_class=secret|rarity=Secret|biome=Enchanted Forest|mps=$750M/s|reward=+32M Speed, $75B}}
+[[Category:Pets]]
+
+=== Steal An Egg Wiki ===
+<mainpage-leftcolumn-start/>
+{{HomePage}}
+<mainpage-endcolumn/>
+<mainpage-rightcolumn-start/>
+{{Countdown}}
+<hr/>
+{{Social}}
+<hr/>
+{{Socials}}
+<mainpage-endcolumn/>
+
+=== Stormbeak ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]
+
+=== Stormbreaker Rhino ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|mps=1.7M/s|grow_time=10m|rarity=Cosmic}}
+[[Category:Pets]]
+
+=== Stormclaw Wolf ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Secret|mps=36M/s|grow_time=2h 30m}}
+[[Category:Pets]]
+
+=== Stormflutter ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+
+=== Stormlands ===
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:{{PAGENAME}}.jpg]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">{{PAGENAME}}</div>
+<div class="sae-zone-sub">'''{{PAGENAME}}''' is a thunder-themed biome. </div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">150,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Stormlands Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:Tempest Bull.webp|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span> 
+<h2>All Stormlands Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="" data-rarity="Epic" data-mps="1.3K/s" data-rewards="">[[Thunderwool| ]][[File:Thunderwool.webp|link=]]<div class="sae-items-name">Thunderwool</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="" data-rarity="Legendary" data-mps="26K/s" data-rewards="">[[Spark Pug| ]][[File:Spark Pug.webp|link=]]<div class="sae-items-name">Spark Pug</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="" data-rarity="Mythic" data-mps="150K/s" data-rewards="">[[Volt Giraffe| ]][[File:Volt Giraffe.webp|link=]]<div class="sae-items-name">Volt Giraffe</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="" data-rarity="Cosmic" data-mps="1.7M/s" data-rewards="">[[Stormbreaker Rhino| ]][[File:Stormbreaker Rhino.webp|link=]]<div class="sae-items-name">Stormbreaker Rhino</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="" data-rarity="Cosmic" data-mps="1.9M/s" data-rewards="">[[Thundercrab| ]][[File:Thundercrab.webp|link=]]<div class="sae-items-name">Thundercrab</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="" data-rarity="Secret" data-mps="36M/s" data-rewards="">[[Stormclaw Wolf| ]][[File:Stormclaw Wolf.webp|link=]]<div class="sae-items-name">Stormclaw Wolf</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="" data-rarity="Secret" data-mps="42M/s" data-rewards="">[[Thundercoil| ]][[File:Thundercoil.webp|link=]]<div class="sae-items-name">Thundercoil</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="" data-rarity="Eternal" data-mps="215M/s" data-rewards="">[[Tempest Bull| ]][[File:Tempest Bull.webp|link=]]<div class="sae-items-name">Tempest Bull</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets-dark">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">02</span>
+<h2>Stormy Egg</h2>
+</div>
+Stormy Egg could be obtained by participating in the Skyfall event and collecting 200 Thunderstones.
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="" data-rarity="Legendary" data-mps="" data-rewards="">[[Stormstring| ]][[File:Stormstring.webp|link=]]<div class="sae-items-name">Stormstring</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Toro" data-rarity="Legendary" data-mps="" data-rewards="">[[Nimbus| ]][[File:Nimbus.webp|link=]]<div class="sae-items-name">Nimbus</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="" data-rarity="Mythic" data-mps="" data-rewards="">[[Sparkfield| ]][[File:Sparkfield.webp|link=]]<div class="sae-items-name">Sparkfield</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="" data-rarity="Cosmic" data-mps="" data-rewards="">[[Cloudcurler| ]][[File:Cloudcurler.webp|link=]]<div class="sae-items-name">Cloudcurler</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="" data-rarity="Secret" data-mps="" data-rewards="">[[Stormflutter| ]][[File:Stormflutter.webp|link=]]<div class="sae-items-name">Stormflutter</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="" data-rarity="Eternal" data-mps="" data-rewards="">[[Stormlord Titan| ]][[File:Stormlord Titan.webp|link=]]<div class="sae-items-name">Stormlord Titan</div></div>
+
+</div>
+</div>
+</div>
+[[Category:Biomes]]
+
+=== Stormlord Titan ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+
+=== Stormstring ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+
+=== Strawberry Elephant ===
+{{Detail
+|pet_image=Strawberry_Elephant.png
+|pet_name=Strawberry Elephant
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Event
+|mps=$110M/s
+|grow_time=4h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+

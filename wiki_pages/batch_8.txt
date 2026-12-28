@@ -1,0 +1,351 @@
+=== Haunted Scorpio ===
+{{Detail
+|pet_image=Haunted Scorpio.webp
+|pet_name=Haunted Scorpio
+|egg_image=Haunted Scorpio Egg.webp
+|egg_name=Haunted Scorpio Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$30M/s
+|reward=$3B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Headless Horseman ===
+{{Detail|pet_image=HorsemanHalloweenPet.webp|pet_name=Headless Horseman|egg_image=|egg_name=Headless Horseman Egg|description=Acquired after collecting 750,000 candy corn|rarity=Divine|rarity_class=divine|biome=|mps=8.5B/s|reward=|grow_time=18 hour}}
+[[Category:Pets]]
+
+=== Hexed Pumpkin ===
+{{Detail
+|pet_image=Hexed Pumpkin.webp
+|pet_name=Hexed Pumpkin
+|egg_image=Hexed Pumpkin Egg.png
+|egg_name=Hexed Pumpkin Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$150M/s
+|reward=$15B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Hollow Bat ===
+{{Detail
+|pet_image=Hollow Bat.webp
+|pet_name=Hollow Bat
+|egg_image=Halloween Dimension Egg.png
+|egg_name=Halloween Dimension Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Halloween Dimension
+|mps=$80K/s
+|reward=$8M
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Holy Peacock ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Holy Peacock.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Holy Peacock}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Holy Peacock Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Holy Peacock Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|cosmic}}}">{{{rarity|Cosmic}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|[[Angels & Demons]]}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$25m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+20m speed, $2.5b}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">20m</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== Hooded Gerbil ===
+{{Detail
+|pet_image=Hooded Gerbil.webp
+|pet_name=Hooded Gerbil
+|egg_image=Hooded Gerbil Egg.png
+|egg_name=Hooded Gerbil Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Halloween Dimension
+|mps=$300K/s
+|reward=$30M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Ice Dragon ===
+{{Detail
+|pet_image=Ice_Dragon.png
+|pet_name=Ice Dragon
+|egg_image=Ice Dragon Egg.png
+|egg_name=Ice Dragon Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Snow]]
+|mps=$65M/s
+|reward=+32k Speed, $6.5b
+|grow_time=4h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+
+=== Iceroot Boar ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Imp ===
+{{Detail
+|pet_image=Imp.png
+|pet_name=Imp
+|egg_image=Imp Egg.png
+|egg_name=Imp Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Angels & Demons]]
+|mps=$16M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Angels & Demons]]
+
+=== Jadefin Swordfish ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Jellynova ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Jerboa ===
+{{Detail
+|pet_image=Jerboa.png
+|pet_name=Jerboa
+|egg_image=Jerboa Egg.png
+|egg_name=Jerboa Egg
+|description=
+|rarity=Common
+|rarity_class=common
+|biome=[[Desert]]
+|mps=$6/s
+|reward=+7.2k Speed, $600
+|grow_time=20s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Jesterpop ===
+{{Detail
+|pet_image=Jesterpop.webp
+|pet_name=Jesterpop
+|egg_image=Jesterpop Egg.webp
+|egg_name=Jesterpop Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Halloween Dimension
+|mps=$40K/s
+|reward=$4M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Jitterbug ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp
+|biome=[[Enchanted Forest]]
+}}
+
+=== Jokur ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Jungle ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Jungle.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Jungle</div>
+<div class="sae-zone-sub">'''Jungle''' is the fourth biome.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">40,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Jungle Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:JungleGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Jungle Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Toucan" data-rarity="Rare" data-mps="$110/s" data-rewards="+8.1K Speed, $11K">[[Toucan| ]][[File:Toucan.png|link=]]<div class="sae-items-name">Toucan</div></div>
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Chimpanzee" data-rarity="Rare" data-mps="$90/s" data-rewards="+7.2K Speed, $9K">[[Chimpanzee| ]][[File:Chimpanzee.png|link=]]<div class="sae-items-name">Chimpanzee</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Crocodile" data-rarity="Epic" data-mps="$420/s" data-rewards="+9K Speed, $42K">[[Crocodile| ]][[File:Crocodile.png|link=]]<div class="sae-items-name">Crocodile</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Gorilla" data-rarity="Legendary" data-mps="$4.8K/s" data-rewards="+9.9K Speed, $480K">[[Gorilla| ]][[File:Gorilla.png|link=]]<div class="sae-items-name">Gorilla</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Orangutini" data-rarity="Legendary" data-mps="5.5K/s" data-rewards="+10.8K Speed, $550K">[[Orangutini Ananassini|Orangutini Ananassini]] [[File:Orangutini Ananassini.png|Link=]]<div class="sae-items-name">Orangutini Ananasini</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Spider" data-rarity="Mythic" data-mps="$22K/s" data-rewards="+12.6K Speed, $2.2M">
+[[File:Spider.png|link=]]<div class="sae-items-name">Spider</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Tiger" data-rarity="Mythic" data-mps="$28K/s" data-rewards="+14.4K Speed, $2.8M">[[Tiger| ]][[File:Tiger.png|link=]]<div class="sae-items-name">Tiger</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="King Snake" data-rarity="Secret" data-mps="$3.5M/s" data-rewards="+18K Speed, $350M">[[King Snake| ]][[File:King Snake.png|link=]]<div class="sae-items-name">King Snake</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== King Gobble ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== King Mammoth ===
+{{Detail
+|pet_image=King_Mammoth.png
+|pet_name=King Mammoth
+|egg_image=King Mammoth Egg.png
+|egg_name=King Mammoth Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Snow]]
+|mps=$400K/s
+|reward=+22.4k Speed, $40m
+|grow_time=15m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+
+=== King Prismtusk ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== King Snake ===
+{{Detail
+|pet_image=King_Snake.png
+|pet_name=King Snake
+|egg_image=King Snake Egg.png
+|egg_name=King Snake Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Jungle]]
+|mps=$3.5M/s
+|reward=+18k Speed, $350m
+|grow_time=1h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+

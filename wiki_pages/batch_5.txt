@@ -1,0 +1,936 @@
+=== Dodo ===
+{{Detail
+|pet_image=Dodo.png
+|pet_name=Dodoo
+|egg_image=Dodo Egg.png
+|egg_name=Dodo Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Prehistoric]]
+|mps=$280/s
+|reward=+240k Speed, $28k
+|grow_time=1m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== Dog ===
+{{Detail
+|pet_image=Dog.png
+|pet_name=Dog
+|egg_image=Dog Egg.png
+|egg_name=Dog Egg
+|description=
+|rarity=Common
+|rarity_class=common
+|biome=[[Forest]]
+|mps=$2/s
+|reward=+460 Speed, $200
+|grow_time=15s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Dr. Scramble Event ===
+<templatestyles src="Template:Callout/styles.css" />
+<templatestyles src="Template:RiftEvent/styles.css" />
+<templatestyles src="Template:DrScrambleEvent/styles.css" />
+
+<div class="sae-event-hero">[[File:DrScrambleEvent.png|link=]]<div class="sae-event-hero-content">
+<div class="sae-event-eyebrow">Steal an Egg</div>
+<div class="sae-event-title">Dr. Scramble Event</div>
+<div class="sae-event-sub">Dr. Scramble has appeared, and his experiments are spreading across the map. His drones are invading the world — destroy them, collect their Samples, and unlock exclusive new rewards.</div>
+<div class="sae-event-chips">
+<span class="sae-event-chip sae-chip-accent">Experiment Shop</span>
+<span class="sae-event-chip sae-chip-accent">Secret Vault</span>
+<span class="sae-event-chip sae-chip-currency">New currency</span>
+</div>
+</div></div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Dr. Scramble Event</div>
+<p class="sae-callout-body">Every '''30 minutes''', Dr. Scramble's drones invade the map. Find and defeat them, collect '''Samples''' from the wreckage, and spend those Samples in the Experiment Shop.</p>
+
+<div class="sae-drone-grid">
+<div class="sae-drone-card">
+<div class="sae-drone-card-image">[[File:ScrapDrone.png|link=]]</div>
+<div class="sae-drone-card-name">Scrap Drone</div>
+<div class="sae-drone-card-desc">Drops Samples on defeat.</div>
+</div>
+<div class="sae-drone-card">
+<div class="sae-drone-card-image">[[File:ReactorDrone.png|link=]]</div>
+<div class="sae-drone-card-name">Reactor Drone</div>
+<div class="sae-drone-card-desc">Drops Samples on defeat.</div>
+</div>
+<div class="sae-drone-card">
+<div class="sae-drone-card-image">[[File:AugmentedDrone.png|link=]]</div>
+<div class="sae-drone-card-name">Augmented Drone</div>
+<div class="sae-drone-card-desc">Drops Samples on defeat.</div>
+</div>
+</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Experiment Shop</div>
+<p class="sae-callout-body">Spend Samples earned from destroyed drones on the following:</p>
+
+<div class="sae-shop-grid">
+
+<div class="sae-shop-card sae-shop-featured">
+<div class="sae-shop-card-icon">[[File:Scrambled.png|link=]]</div>
+<div class="sae-shop-card-name">Scrambled Mutation</div>
+<div class="sae-shop-card-badge">x1 · 10%</div>
+<div class="sae-shop-card-price">🧪 475</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Experiment 001 Egg.png|link=]]</div>
+<div class="sae-shop-card-name">Experiment #001 Egg</div>
+<div class="sae-shop-card-badge">1/1 left</div>
+<div class="sae-shop-card-timer"></div>
+<div class="sae-shop-card-price">🧪 6,500</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Nibbles -013 Egg.png|link=]]</div>
+<div class="sae-shop-card-name">Nibbles #013 Egg</div>
+<div class="sae-shop-card-badge">3/3 left</div>
+<div class="sae-shop-card-timer"></div>
+<div class="sae-shop-card-price">🧪 2,950</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Cash Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Cash Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">🧪 275</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Speed Booster.png|link=]]</div>
+<div class="sae-shop-card-name">1.25x Speed</div>
+<div class="sae-shop-card-badge">5m</div>
+<div class="sae-shop-card-price">🧪 375</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Treadmill Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Treadmill Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">🧪 375</div>
+</div>
+
+</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Experiment #013 Secret</div>
+<p class="sae-callout-body">One of Dr. Scramble's experiments has escaped. Somewhere on the map, '''Nibbles''' — also known as '''Experiment #013''' — is hiding from Dr. Scramble.</p>
+<ol>
+<li>Find Nibbles hiding somewhere in the world.</li>
+<li>Discover his secret mission.</li>
+<li>Complete his mission.</li>
+<li>Obtain a secret item.</li>
+</ol>
+
+<hr>
+
+<div class="sae-callout-title">Stolen Experiment Vault</div>
+<p class="sae-callout-body">A damaged vault has appeared, missing 5 parts. Collect all 5 to unlock it — 2 Lost Parts found scattered across the biomes, and 3 Drone Parts dropped by Dr. Scramble's drones.</p>
+
+<div class="sae-vault-image">[[File:StolenExperimentVault.png|link=]]</div>
+
+<div class="sae-callout-tip">'''Reward:''' Completing the Vault grants a '''Bat'''.</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Vault Guide</div>
+
+<div class="sae-step-grid">
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Go to Abyss Ocean</div></div>
+<div class="sae-step-image">[[File:DrGuide1.png|link=]]</div>
+<div class="sae-step-desc">On the left-hand side of the wall in [[Abyss Ocean]] is a cave where the quest begins.</div>
+</div>
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Talk to #013</div></div>
+<div class="sae-step-image">[[File:DrGuide2.png|link=]]</div>
+<div class="sae-step-desc">Talk to the escaped Experiment #013 to begin the quest.</div>
+</div>
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Find Lost Part #1</div></div>
+<div class="sae-step-image">[[File:DrGuide3.png|link=]]</div>
+<div class="sae-step-desc">Lost Part #1 is located inside the [[Volcano]].</div>
+</div>
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Find Lost Part #2</div></div>
+<div class="sae-step-image">[[File:DrGuide4.png|link=]]</div>
+<div class="sae-step-desc">Lost Part #2 is located behind the bush in [[Prehistoric]], near the T-Rex.</div>
+</div>
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Get 3 Drone Parts</div></div>
+<div class="sae-step-image">[[File:DrGuide5.png|link=]]</div>
+<div class="sae-step-desc">Defeat the drones that spawn around the map every '''30 minutes''' for a random chance at a Drone Part. Higher-health drones drop more of the limited Sample currency, spendable in the Experiment Shop found beneath the pet menu.</div>
+</div>
+
+<div class="sae-step-card">
+<div class="sae-step-head"><div class="sae-step-title">Quest Reward</div></div>
+<div class="sae-step-image">[[File:Scrambler.png|link=]]</div>
+<div class="sae-step-desc">Completing all 5 parts grants the new limited '''Scrambler''' bat.</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Dr. Scramble Will Return</div>
+<p class="sae-callout-body">The following week's update is expected to be significant — Dr. Scramble is set to return.</p>
+</div>
+__NOTOC__
+<templatestyles src="Template:Callout/styles.css" />
+<templatestyles src="Template:RiftEvent/styles.css" />
+<templatestyles src="Template:DrScrambleEvent/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-event-hero">[[File:DrScramble.png|link=]]<div class="sae-event-hero-content">
+<div class="sae-event-eyebrow">Steal an Egg</div>
+<div class="sae-event-title">Dr. Scramble's Laboratory</div>
+<div class="sae-event-sub">We've seized control of Dr. Scramble's Laboratory! Fight off his Mecha, climb the Boss Milestone track, and trade eggs for Samples in the reworked Laboratory.</div>
+<div class="sae-event-chips">
+<span class="sae-event-chip sae-chip-accent">22 new pets</span>
+<span class="sae-event-chip sae-chip-accent">Boss Milestone Event</span>
+<span class="sae-event-chip sae-chip-accent">Boss Mastery</span>
+<span class="sae-event-chip sae-chip-currency">Samples</span>
+</div>
+</div></div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Dr. Scramble Event — Part 2</div>
+<p class="sae-callout-body">Every '''30 minutes''', Dr. Scramble returns in his Mecha to take over the map. Defeat him to earn '''Samples''' and climb the new '''100-tier Boss Milestone''' track.</p>
+<div class="sae-callout-tip">'''Tier 100:''' Reaching the top of the milestone track unlocks an '''OP Eternal''' reward pet.</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Boss Mastery</div>
+<p class="sae-callout-body">Every time you defeat Dr. Scramble, your Boss Mastery Points go up by '''1'''. Reaching the point totals below unlocks the matching reward:</p>
+
+<div style="display:flex; flex-wrap:wrap; gap:12px;">
+{{#invoke:Pets|card|Eye Bat 021}}
+{{#invoke:Pets|card|Citadel Snail 007}}
+{{#invoke:Pets|card|Uncoiled Armadillo}}
+{{#invoke:Pets|card|Mecha Chompa}}
+{{#invoke:Pets|card|Pink Dragon Experiment 010}}
+</div>
+
+<div class="sae-callout-tip">'''Points required:''' Eye Bat #021 — 10 · Citadel Snail #007 — 25 · Uncoiled Armadillo — 50 · Mecha Chompa — 75 · Pink Dragon Experiment #010 — 100</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">The Laboratory</div>
+<p class="sae-callout-body">A permanent Laboratory banner rotates through three egg pools. Each pool draws its pets from a specific set of eggs:</p>
+
+{| class="sae-table sortable" style="text-align:center; width:100%;"
+!Banner
+!Draws From
+|-
+|Biohazard
+|[[Prehistoric]], [[Cosmic]], and [[Cherry Blossom]] eggs
+|-
+|Experimental
+|[[Cosmic]], [[Cherry Blossom]], and [[Titan Temple]] eggs
+|-
+|Unstable DNA
+|[[Cosmic]], [[Cherry Blossom]], [[Titan Temple]], and [[Angels & Demons]] eggs
+|}
+
+<div class="sae-callout-title">Pet Requirements</div>
+<p class="sae-callout-body">The Laboratory asks for pets tied to whichever banner is currently active. Each egg is split into rarity tiers:</p>
+
+<div class="sae-callout-tip">
+'''Biohazard'''<br>
+Prehistoric Egg — Rare: [[Dodo]] · Legendary: [[Pterodactyl]] · Mythic: [[Ankylosaurus]] · Cosmic: [[Triceratops]], [[Bronto]]<br>
+Cosmic Egg — Epic: [[Centapede]] · Legendary: [[Cosmic Gecko]] · Mythic: [[Cosmic Gorilla]] · Cosmic: [[La Vacca Saturno Saturnita]]<br>
+Cherry Blossom Egg — Epic: [[Crane]] · Legendary: [[Salamander]] · Mythic: [[Red Panda]] · Cosmic: [[Koi]], [[Snowy Owl]]
+</div>
+
+<div class="sae-callout-tip">
+'''Experimental'''<br>
+Cosmic Egg — Epic: [[Centapede]] · Legendary: [[Cosmic Gecko]] · Mythic: [[Cosmic Gorilla]] · Cosmic: [[La Vacca Saturno Saturnita]]<br>
+Cherry Blossom Egg — Epic: [[Crane]] · Legendary: [[Salamander]] · Mythic: [[Red Panda]] · Cosmic: [[Koi]], [[Snowy Owl]]<br>
+Titan Temple Egg — Legendary: [[Crustacia]], [[Spideron]] · Mythic: [[Bladehide]] · Cosmic: [[Mantaris]], [[Rhinotaur]]
+</div>
+
+<div class="sae-callout-tip">
+'''Unstable DNA'''
+
+Cosmic Egg — Epic: [[Centapede]] · Legendary: [[Cosmic Gecko]] · Mythic: [[Cosmic Gorilla]]<br>
+Cherry Blossom Egg — Epic: [[Crane]] · Legendary: [[Salamander]] · Mythic: [[Red Panda]] · Cosmic: [[Koi]], [[Snowy Owl]]<br>
+Titan Temple Egg — Legendary: [[Crustacia]], [[Spideron]] · Mythic: [[Bladehide]] · Cosmic: [[Mantaris]], [[Rhinotaur]]<br>
+Angels & Demons Egg — Legendary: [[Light Dove]], [[Flame Sprite]] · Mythic: [[Winged Lamb]], [[Toro]] · Cosmic: [[Demon Hound]], [[Imp]], [[Sacred Moth]], [[Holy Peacock]] · Secret: [[Gargoyle]], [[Pure Jellyfish]]
+</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Dr. Scramble's Lab Pets</div>
+<p class="sae-callout-body">All pets currently obtainable through Dr. Scramble's Laboratory, from every banner combined.</p>
+
+{{PetGallery|biome=Biohazard Egg,Experimental Egg,Unstable Egg}}
+
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Secret Boss Drop</div>
+<p class="sae-callout-body">There's also a super rare chance when defeating Dr. Scramble to obtain the newest Divine:</p>
+
+<div style="display:flex; flex-wrap:wrap; gap:12px;">
+{{#invoke:Pets|card|Mecha Scrambler}}
+</div>
+</div>
+
+[[Category:Events]]
+
+
+[[Category:Events]]
+
+=== Dreadclaw ===
+{{Detail
+|pet_image=Dreadclaw.png
+|pet_name=Dreadclaw
+|egg_image=Riftbeasts Egg.png
+|egg_name=Riftbeasts Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=
+|mps=$2.2M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Dreadscale ===
+{{Detail
+|pet_image=Dreadscale.png
+|pet_name=Dreadscale
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$2B/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Dreadstinger ===
+{{Detail
+|pet_image=Dreadstinger.png
+|pet_name=Dreadstinger
+|egg_image=Experimental Egg.png
+|egg_name=Experimental Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=
+|mps=$2B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Experimental Egg]]
+
+=== Drilla ===
+{{Detail
+|pet_image=Drilla.png
+|pet_name=Drilla
+|egg_image=Drilla Egg.png
+|egg_name=Drilla Egg
+|description=Admin abuse monster obby
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=
+|mps=$100M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Drop Rates ===
+This page lists every animals you can get in the different zones + their spawn/drop chance. If you're wondering these percentages had been found in the game files at the following path : ReplicatedStorage/Data/Areas.
+
+== Forest ==
+ Chicken = 34
+ Dog = 24
+ Bird (internally named DesertLark) = 17
+ Burrowing Owl = 10
+ Raccoon = 7
+ Fox (internally named Mire Fox) = 4.5
+ Bear = 2.5
+ Brr Brr Patapim = 1
+
+== Lake ==
+ Frog = 29.274167
+ Duckling = 23.217443
+ Catfish = 17.160719
+ Turtle = 12.113448
+ Trulimero Trulicina = 8.075632
+ Swan = 5.551997
+ Axolotl (internally named Dream Axolotl) = 4.037816
+ Leviathan (internally named Basilisk) = 0.568777
+
+== Desert ==
+ Jerboa = 26.585432
+ Fennec (internally named FennecFox) = 20.450332
+ Camel = 15.337749
+ Tob Tobi Tob Tob = 12.270199 
+ Snake (internally named Rattlesnake) = 9.20265
+ Sand Spider = 8.180133
+ Scorpion (internally named DeathstalkerScorpion) = 6.646358
+ Royal Sphinx (internally named Irihorus) = 1.327147
+
+== Jungle ==
+ Chimpanzee = 26.006779
+ Toucan = 20.005214
+ Crocodile = 17.004432
+ Gorilla = 13.003389
+ Orangutini Ananassini = 11.002868
+ Spider = 7.852047
+ Tiger = 5.001304
+ King Snake (internally named Warden) = 0.123968
+
+== Snow ==
+ Penguin = 29.444067
+ Walrus = 21.570745
+ Polar Bear = 18.335133
+ Sabertooth Tiger = 14.020984
+ Mammoth = 11.86391
+ King Mammoth (internally named Colossal Mammoth) = 4.171033
+ Yeti = 0.371904
+ Ice Dragon = 0.222224
+
+== Volcano ==
+ Lav Gecko (internally named Ash Gecko) = 26.848869
+ Lava frog = 22.040116
+ Flaming Bull = 18.032822
+ Lava Iguana = 15.027352
+ Chillin Chilli = 17.030999
+ Cerberus = 0.61984
+ Phoenix (internally named Ascended Vermilion Phoenix) = 0.222224
+ Lava Dragon (internally named Dragon) = 0.177779
+
+== Abyss Ocean ==
+ Parrotfish = 34.755713
+ Swordfish = 24.665345
+ Shark (internally named Finned Thresher) = 19.059585
+ Orca = 14.574977
+ Whale Shark = 3.412663
+ Beluga Whale (internally named Alabaster Whale) = 2.616375
+ Kraken = 0.826453
+ El Maja = 0.08889
+
+== Prehistoric ==
+ Dodo = 39.066058
+ Pterodactyl = 26.044039
+ Ankylosaurus = 20.835231
+ Triceratops = 4.929402
+ Bronto = 6.995959
+ TRex (internally named Tyrannosaurus Rex) = 0.991743
+ Tralaledon = 0.826453
+ Mosasaurus = 0.311113
+
+== Cosmic ==
+ Centapede = 39.869773
+ Cosmic Gecko (internally named Galaxy Gecko) = 34.387407
+ Cosmic Gorilla (internally named Cyclops Gorilla) = 19.618806
+ La Vacca Saturno Saturnita = 4.550072
+ Cosmic Skeleton Boss (internally named Alien Skeleton Boss) = 0.495856
+ Cosmic Dragon (internally named Cave Dragon) = 0.743784
+ Eternal Lunar Dragon = 0.311104
+ Unicorn = 0.0231993
+
+== Cherry Blossom ==
+ Crane = 37.51
+ Salamander = 26.27
+ Red Panda = 16.83
+ Snowy Owl = 13.96
+ Koi = 4.36
+ Stag = 0.74
+ Oni Tiger = 0.31
+ Kitsune = 0.02
+
+== Titan Temple ==
+ Spideron (internally named Kaiju Spider) = 37.51
+ Crustacia (internally named Crab) = 26.27
+ Bladehide (internally named Blade Head) = 16.83
+ Mantaris (internally named Mantis) = 13.96
+ Rhinotaur (internally named Rhino) = 4.36
+ Mutant Shark (internally named Shark) = 0.74
+ Gorilla King (internally named King Kong) = 0.31
+ Nightflame (internally named Godzilla) = 0.02
+
+== Angels vs Demons ==
+This biome is kinda special because it can allow you to go to 1 of 3 differents biomes with different pets & chances.
+
+=== Angels (45% chance of appearing as the 13th biome) ===
+ Light Dove (internally named Dove) = 37.51
+ Winged Lamb (internally named Lamb) = 26.27
+ Sacred Moth (internally named Moth) = 16.83
+ Holy Peacock (internally named Peacock) = 13.96
+ Pure Jellyfish (internally named Jellyfish) = 4.36
+ Centaur = 0.74
+ Pegasus = 0.31
+ ArchAngel = 0.02
+
+=== Demons (45% chance of appearing as the 13th biome) ===
+ Flame Sprite = 37.51
+ Toro = 26.27
+ Imp = 16.83
+ Demon Hound = 13.96
+ Gargoyle (internally named Dark Gargoyle) = 4.36
+ RazorFang = 0.74
+ Skeleton Horse = 0.31
+ World Burner = 0.02
+
+=== Angels & Demons (10% chance of appearing as the 13th biome) ===
+ Sacred Moth (internally named Moth) = 23.23
+ Imp = 23.23
+ Holy Peacock (internally named Peacock) = 19.27
+ Demon Hound = 19.27
+ Pure Jellyfish (internally named Jellyfish) = 6.02
+ Gargoyle (internally named Dark Gargoyle) = 6.02
+ Centaur = 1.02
+ RazorFang = 1.02
+ Pegasus = 0.43
+ Skeleton Horse = 0.43
+ ArchAngel = 0.03
+ World Burner = 0.03
+
+== Enchanted Forest ==
+ Prism Gecko = 37.51
+ Petal Beetle (internally named Cosmic Beetle Blue) = 26.27
+ Enchanted Bluejay = 16.83
+ Astral Jackalope (internally named Spirit Hare) = 13.96
+ Spirit Panda = 4.36
+ Starry Fox (internally named Cosmic Fox) = 0.74
+ Celestial Sunlion (internally named Cosmic Lion) = 0.31
+ Royal Skywhale = 0.02
+
+== [Limited Time Event] Halloween Dimension (2026) ==
+this biome was divided on 3 zones with different drops, similar to Angels vs Demons. Unlike the rest of the biomes however, it's seemed to work like weights, instead of percentages.
+
+=== Graveyard (Zone 1) ===
+ Whiskers = 39.87
+ Jesterpop = 34.39
+ Candlefang = 19.62
+ Spirit Knight = 4.55
+ Graveyard Brute = 1.24
+ Ghost Reaper = 0.31
+
+=== Haunted Swamp (Zone 2) ===
+ Hooded Gerbil = 38.39
+ Toadstool = 27.27
+ Patchwork Imp = 18.83
+ Haunted Scorpio = 13.96
+ BloodBloom = 1.24
+ Shelltide Voyager = 0.31
+
+=== Abandoned Manor (Zone 3) ===
+ Mimic Chest = 43.1
+ Crowshade = 37.51
+ Hexed Pumpkin = 18.32
+ Werewolf = 0.74
+ Gorillastein (internally named Abomination Kong) = 0.31
+ Voidseer Pumpkin = 0.056
+
+== Aliens ==
+
+=== Alien Planet (Main Biome) ===
+ Bloomfin = 37.51
+ Vexlet = 26.27
+ Bloomspire = 16.83
+ Glacigon = 13.96
+ Redmaw = 4.36
+ Aurora Stag = 0.74
+ Viridian Prowler = 0.31
+ Obsidian Rex = 0.02
+
+=== Flooded Alien Planet ===
+ Jellynova = 73
+ Flarefish = 20
+ Tideler = 5
+ Abyssjaw = 1.9
+ Prismare (internally named Celestial Novacoil) = 0.1
+
+=== Eclipse ===
+the Nebuloth Kraken has a 4% chance of catching during Cosmic Eclipse with a limited stock of 750.
+
+== Stormlands ==
+ Thunderwool = 39.06
+ Spark Pug = 26.04
+ Volt Giraffe = 20.84
+ Stormbreaker Rhino = 7
+ Thundercrab = 4.93
+ Stormclaw Wolf = 0.99
+ Thundercoil = 0.83
+ Tempest Bull = 0.31
+
+== Tundra ==
+ Flurry Hare = 37.51
+ Frostwing Owl = 26.27
+ Glacier Walrus = 16.83
+ Glacier Elk (internally named Frosted Stag) = 13.96
+ Tundra Ox = 4.36
+ Glacierhorn Rhino = 0.74
+ Frostbite (internally named Frost Kraken) = 0.31
+ The Abominable (internally named Avalanche Brute) = 0.02
+
+== [Limited Time Event] Christmas Biomes ==
+Like Halloween Dimension, it's seems to work like weights, instead of percentages.
+
+=== Nutcracker Kingdom ===
+ Flurry Gnome = 39.87
+ Captain Wags = 34.39
+ Prince Squeak = 19.62
+ Frostwick Lantern = 4.55
+ Nutcracker Conductor = 1.24
+ General Nutcracker = 0.31
+
+=== Candycane Forest ===
+ Gingerbread Bella = 39.87
+ Sir Peppermint = 34.39
+ Hollyhare = 19.62
+ Chimney Spirit = 4.55
+ Canefang = 1.24
+ Frosthorn Beast = 0.31
+
+=== Krampus Castle ===
+ Krampus Imp = 43.1
+ Bloodmoon Howler = 37.51
+ Chain Maw = 18.32
+ Frost Wendigo = 0.74
+ Midnight Mauler = 0.31
+ Krampus Skywhale = 0.056
+
+=== Christmas Village ===
+ Jinglebug = 43.1
+ Bowbox = 37.51
+ Chef Crumble = 18.32
+ Borealis Jellyfish = 0.74
+ Pinecrest Turtle = 0.31
+ Fractal Frost = 0.056
+
+=== Duckling ===
+{{Detail
+|pet_image=Duckling.png
+|pet_name=Duckling
+|egg_image=Duckling Egg.png
+|egg_name=Duckling Egg
+|description=
+|rarity=Common
+|rarity_class=common
+|biome=[[Lake]]
+|mps=$4/s
+|reward=+2.2k Speed, $400
+|grow_time=20s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Dunkleosteus ===
+
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png}}
+
+=== Eggs ===
+<templatestyles src="Template:EggGallery/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Eggs</div>
+<p class="sae-callout-body">Eggs are one of the primary mechanics and progression systems in ''Steal an Egg''. Players must locate nests in various zones, retrieve eggs while dodging guardian beasts, and carry them back to their base pens to hatch unique pets.</p>
+<p class="sae-callout-body"></p>
+<p class="sae-callout-body"></p>
+<p class="sae-callout-body"></p>
+<p class="sae-callout-body"></p>
+
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">About Eggs</div>
+<p class="sae-callout-body">The main objective of ''Steal an Egg'' is to collect and steal valuable eggs while avoiding the monsters that protect them. Each egg contains a unique pet that can be obtained by hatching it in your pen. The value of the egg and the income generated by the pet depend on two main factors: its size and its rarity.</p>
+
+<p class="sae-callout-body">One very important thing to know is that all eggs come in different colors; these colors affect the appearance of the egg and the pet, but not the income they generate, so rely on the egg's shape instead.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Spawn & Reset Mechanics</div>
+<p class="sae-callout-body">'''Egg Resets:''' The eggs reset every 5 minutes.
+'''Biome Eggs:''' Each zone has its own specific eggs.
+'''Limited Eggs:''' Special event eggs (such as Brainrot Eggs or event-exclusive eggs) do not spawn in normal biome nests and can only be obtained through the Store or special events like Admin Abuse.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">All Eggs</div>
+<p class="sae-callout-body">Eggs are grouped by '''[[Biomes]]''', in the order you'll unlock them as your Speed increases. Tap any egg to view the page for the pet it hatches.</p>
+
+{{#invoke:Eggs|gallery
+}}
+
+</div>
+
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Egg Sizes & Guardians</div>
+
+<p class="sae-callout-body">'''Egg Sizes & Multipliers'''<br>
+Eggs of various sizes appear alongside the parents in the area. The larger the egg, the higher the value multiplier applied to the animal inside it.</p>
+
+<p class="sae-callout-body">But above all, it will be heavier, and you will be slower.</p>
+
+<div class="sae-callout-tip">'''The Egg Guardians'''<br>
+The eggs are protected by dangerous monsters that sleep next to their nests. Players must approach, steal the eggs, and run to avoid being caught by the monsters.<br><br>
+Movement speed (upgraded via Treadmills and Trails) is crucial to outrun fast guardians in higher-level biomes.<br><br>
+Successfully stealing precious eggs and obtaining rare pets is the key to progressing; outpace other players by snagging rare eggs and become the strongest player in ''Steal an Egg''.</div>
+
+=== El Maja ===
+{{Detail
+|pet_image=El Maja.png
+|pet_name=El Maja
+|egg_image=El Maja Egg.png
+|egg_name=El Maja Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Abyss Ocean]]
+|mps=$130M/s
+|reward=+180k Speed, $13b
+|grow_time=5h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+[[Category:Ghbvhb]]
+
+=== Electric Eel ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Ember Dragon ===
+{{Detail
+|pet_image=Ember_Dragon.png 
+|pet_name=Ember Dragon
+|egg_image=Dragon Egg.png
+|egg_name=Dragon Egg
+|description=Admin abuse Dragon Lair
+|rarity=Secret
+|rarity_class=Secret
+|biome=
+|mps=$90B/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Enchanted Bluejay ===
+{{Detail
+|pet_image=Enchanted Bluejay.webp
+|pet_name=Enchanted Bluejay
+|egg_image=Enchanted Bluejay Egg.webp
+|egg_name=Enchanted Bluejay Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Enchanted Forest]]
+|mps=$2.5M/s
+|reward=+6M Speed, $250M
+|grow_time=13min
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Enchanted Forest]]
+
+=== Enchanted Forest ===
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:{{PAGENAME}}.png]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">{{PAGENAME}}</div>
+<div class="sae-zone-sub">'''{{PAGENAME}}''' is a biome.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">50,000,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian sae-zone-guardian">
+<div class="sae-zone-guardian-half">
+<div class="sae-zone-guardian-header">{{PAGENAME}} Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:Enchanted Lion V2.png]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>{{PAGENAME}} Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-grid"><div class="sae-items-card sae-items-rarity-legendary" data-name="Prism Gecko" data-rarity="Legendary" data-mps="$95K/s" data-rewards="Unconfirmed"><div class="sae-items-name">Prism Gecko</div>[[File:PrismGecko.webp|thumb]]350 K/s
+</div><div class="sae-items-card sae-items-rarity-legendary" data-name="Petal Beetle" data-rarity="Legendary" data-mps="$130K/s" data-rewards="Unconfirmed"><div class="sae-items-name">Petal Beetle</div>1.2M/s
+</div><div class="sae-items-card sae-items-rarity-mythic" data-name="Enchanted Bluejay" data-rarity="Mythic" data-mps="$750K/s" data-rewards="Unconfirmed">
+<div class="sae-items-name">Enchanted Bluejay</div>2.5M/s
+</div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Astral Jackalope" data-rarity="Cosmic" data-mps="$11M/s" data-rewards="Unconfirmed"><div class="sae-items-name">Astral Jackalope[[File:AstralJackalope.webp|thumb]]30M/s
+</div></div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Rhinotaur" data-rarity="Cosmic" data-mps="$17.5M/s" data-rewards="Unconfirmed"><div class="sae-items-name">Spirit Panda[[File:SpiritPanda.png|thumb]]</div>90M/s
+</div><div class="sae-items-card sae-items-rarity-secret" data-name="Spirit Panda" data-rarity="Secret" data-mps="$215M/s" data-rewards="Unconfirmed"><div class="sae-items-name">Starry Fox[[File:Starry Fox.webp|thumb]]</div>750M/s
+</div><div class="sae-items-card sae-items-rarity-eternal" data-name="Starry Fox" data-rarity="Eternal" data-mps="$880M/s" data-rewards="Unconfirmed"><div class="sae-items-name">Celestial Sunlion[[File:Celestial Sunlion.webp|thumb]]</div>2B/s
+</div><div class="sae-items-card sae-items-rarity-divine" data-name="Nightflame" data-rarity="Divine" data-mps="$3B/s" data-rewards="Unconfirmed"><div class="sae-items-name">Royal Skywhale[[File:Royal Skywhale.webp|thumb]]</div>8B/s
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets-dark">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">02</span>
+<h2>Fusion</h2>
+</div>
+Two players fuse [[Celestial Sunlion]] and [[Royal Skywhale]]
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Spirit World Guardian" data-rarity="Divine" data-mps="$225K/s" data-rewards="Unconfirmed">[[Spirit World Guardian| ]][[File:Spirit World Guardian.webp|link=]]<div class="sae-items-name">Spirit World Guardian</div>26B/s
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="puzzle">
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">03</span>
+<h2>Puzzle</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Jitterbug" data-rarity="Secret" data-mps="$2.6B/s" data-rewards="Unconfirmed">[[Jitterbug| ]][[File:Jitterbug.webp|link=]]<div class="sae-items-name">[[Jitterbug]]</div>130M/s
+</div>
+[[Category:Biomes]]
+
+=== Engine Snail ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp}}
+
+=== Equinox ===
+{{Detail
+|pet_image=Equinox.png
+|pet_name=Equinox
+|egg_image=Find Brock egg
+|egg_name=Equinox Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Angels & Demons]]
+|mps=$1.8B/s
+|reward=88888888
+|grow_time=12 
+Equinox
+Equinox Egg
+Description
+Stats
+Rarity
+Eternal
+Biome
+Angels & Demons
+MPS
+$1.8B/s
+Reward
+88888888
+Grow Time
+10hrs
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Angels & Demons]]
+
+=== Eternal Lunar Dragon ===
+{{Detail
+|pet_image=Eternal_Lunar_Dragon.png
+|pet_name=Eternal Lunar Dragon
+|egg_image=Eternal Lunar Dragon Egg.png
+|egg_name=Eternal Lunar Dragon Egg
+|description=Eternal Lunar Dragon is an Eternal rarity pet from the Cosmic biome in Steal An Egg that hatches from the Eternal Lunar Dragon Egg—an oversized, black-and-white striped egg covered in protruding white crystal spikes. In its hatched form, it appears as a large, blocky winged dragon with a celestial lunar color scheme and glowing accents (which can vary depending on spawn colors or mutations).
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Cosmic]]
+|mps=$250M/s
+|reward=+1.9m Speed, $25b
+|grow_time=7h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+[[Category:Eternal]]
+
+=== Events ===
+steal an egg event have many events there are 5 events
+

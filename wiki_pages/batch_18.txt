@@ -1,0 +1,315 @@
+=== Toucan ===
+{{Detail
+|pet_image=Toucan.png
+|pet_name=Toucan
+|egg_image=Toucan Egg.png
+|egg_name=Toucan Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=Jungle
+|mps=$110/s
+|reward=+8.1k Speed, $11k
+|grow_time=40s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Toucax ===
+{{Detail
+|pet_image=Toucax.png
+|pet_name=Toucax
+|egg_image=Biohazard Egg.png
+|egg_name=Biohazard Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Biohazard Egg
+|mps=$30M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Biohazard Egg]]
+
+=== Toxic Hedgehog ===
+{{Detail
+|pet_image=Toxic Hedgehog.png
+|pet_name=Toxic Hedgehog
+|egg_image=Toxic Hedgehog Egg.png
+|egg_name=Toxic Hedgehog Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Event
+|mps=$1.75B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Toxic Rat ===
+{{Detail
+|pet_image=Toxic Rat.png
+|pet_name=Toxic Rat
+|egg_image=Biohazard Egg.png
+|egg_name=Biohazard Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Biohazard Egg
+|mps=$180K/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Biohazard Egg]]
+
+=== Trail ===
+<templatestyles src="Template:Callout/styles.css" />
+<templatestyles src="Template:TrailGallery/styles.css" />
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Trails</div>
+<p class="sae-callout-body">'''Trails''' are cosmetic upgrades that boosts the amount you gain while on the treadmill by a fixed multiplier. Higher-rarity trails cost significantly more but grant a much larger Speed gain multiplier, making them essential for reaching the game's farthest biomes. It is important to note that they do not actually give you any additional speed while not on the treadmill. </p>
+<div class="sae-callout-tip">'''Tip:''' Only one Trail can be equipped at a time — equipping a higher-rarity Trail always replaces the one currently active.</div>
+
+{{TrailGallery}}
+
+</div>
+
+=== Tralaledon ===
+{{Detail
+|pet_image=Tralaledon.png
+|pet_name=Tralaledon
+|egg_image=Tralaledon Egg.png
+|egg_name=Tralaledon Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Prehistoric
+|mps=$32M/s
+|reward=+480k Speed, $3.2b
+|grow_time=3h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== Treadmill ===
+<templatestyles src="Template:Callout/styles.css" />
+<templatestyles src="Template:Treadmill/styles.css" />
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Treadmill </div>
+<p class="sae-callout-body">The '''Treadmill''' is a training machine in ''Steal an Egg'' used to increase a player's '''Speed'''. Speed is one of the most important stats in the game, as it allows players to unlock and travel to progressively farther [[biomes]].</p>
+<p class="sae-callout-body">As players progress through the game, they can upgrade their Treadmill to gain Speed more effectively. Higher Speed is required to access later zones, escape stronger Guardians, and successfully carry stolen Eggs back to the player's base.</p>
+
+{{TreadmillGallery}}</div>
+
+[[Category:Game Mechanics]]
+
+=== Triceratops ===
+{{Detail
+|pet_image=Triceratops.png
+|pet_name=Triceratops
+|egg_image=Triceratops Egg.png
+|egg_name=Triceratops Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Prehistoric
+|mps=$1.2M/s
+|reward=+360k Speed, $120m
+|grow_time=8m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+[[Category:Nothing rlly good]]
+
+=== Trulimero Trulicina ===
+{{Detail
+|pet_image=Trulimero_Trulicina.png
+|pet_name=Trulimero Trulicina
+|egg_image=Trulimero Trulicina Egg.png
+|egg_name=Trulimero Trulicina Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Lake
+|mps=$260/s
+|reward=+3k Speed, $26k
+|grow_time=1m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Tundra ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<div class="sae-zone-page">
+<div class="sae-zone-hero">
+=== [[File:Tundra.webp|link=]] ===
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Tundra</div>
+<div class="sae-zone-sub"></div>
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">300B Speed Required</span>
+</div>
+</div>Dragon pass
+</div>[[File:Dragon pass.png|thumb|708x708px]]<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Tundra Guardian</div>
+<div class="sae-zone-guardian-panel"><div class="sae-zone-guardian-frame"></div></div>
+</div>
+<div class="sae-zone-section" id="pets">
+<div class="sae-zone-sec-head"><span class="sae-zone-sec-num"></span><h2>All Pets</h2></div>
+<p class="sae-zone-sec-desc"></p>
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+<div class="sae-items-grid">
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Flurry Hare" data-rarity="Legendary" data-mps="" data-rewards="">[[Flurry Hare| ]][[File:Flurry Hare.webp|link=]]<div class="sae-items-name">Flurry Hare</div></div>700K/s<div class="sae-items-card sae-items-rarity-mythic" data-name="Frostwing Owl" data-rarity="Mythic" data-mps="" data-rewards="">[[Frostwing Owl| ]][[File:Frostwing Owl.webp|link=]]<div class="sae-items-name">Frostwing Owl</div></div>2.5 M/s<div class="sae-items-card sae-items-rarity-mythic" data-name="Tundra Ox" data-rarity="Mythic" data-mps="" data-rewards="">[[Tundra Ox| ]][[File:Tundra Ox.webp|link=]]<div class="sae-items-name">Tundra Ox</div></div>5M/s<div class="sae-items-card sae-items-rarity-cosmic" data-name="Glacier Walrus" data-rarity="Cosmic" data-mps="" data-rewards="">[[Glacier Walrus| ]][[File:Glacier Walrus.webp|link=]]<div class="sae-items-name">Glacier Walrus</div></div>60M/s<div class="sae-items-card sae-items-rarity-cosmic" data-name="Glacier Elk" data-rarity="Cosmic" data-mps="" data-rewards="">[[Glacier Elk| ]][[File:Glacier Elk.webp|link=]]<div class="sae-items-name">Glacier Elk</div></div>175M/s<div class="sae-items-card sae-items-rarity-secret" data-name="Glacierhorn Rhino" data-rarity="Secret" data-mps="" data-rewards="">[[Glacierhorn Rhino| ]][[File:Glacierhorn Rhino.webp|link=]]<div class="sae-items-name">Glacierhorn Rhino 2/B s</div></div>
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Frostbite" data-rarity="Eternal" data-mps="" data-rewards="">[[Frostbite| ]][[File:Frostbite.webp|link=]]<div class="sae-items-name">Frostbite</div>5B/s
+</div><div class="sae-items-card sae-items-rarity-divine" data-name="The Abominable" data-rarity="Divine" data-mps="" data-rewards="">[[The Abominable| ]][[File:The Abominable.webp|link=]]</div>The Abominable 
+</div>20B/s
+</div></div></div>
+[[Category:Biomes]]
+
+=== Tundra Ox ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|rarity=Mythic|mps=$5M/s}}
+[[Category:Pets]]
+
+=== Tung Tung Sahur ===
+{{Detail
+|pet_image=Tung_Tung_Sahur.png
+|pet_name=Tung Tung Sahur
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=Event
+|mps=$100/s
+|grow_time=15s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Turtle ===
+{{Detail
+|pet_image=Turtle.png
+|pet_name=Turtle
+|egg_image=Turtle Egg.png
+|egg_name=Turtle Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=Lake
+|mps=$60/s
+|reward=+2.7k Speed, $6k
+|grow_time=50s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Uncoiled Armadillo ===
+{{Detail
+|pet_image=Uncoiled Armadillo.png
+|pet_name=Uncoiled Armadillo
+|egg_image=Uncoiled Armadillo Egg.png
+|egg_name=Uncoiled Armadillo Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Event
+|mps=$625K/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Unicorn ===
+{{Detail
+|pet_image=Unicorn.png
+|pet_name=Unicorn
+|egg_image=Unicorn Egg.png
+|egg_name=Unicorn Egg
+|description= first divine of the game
+|rarity=Divine
+|rarity_class=divine
+|maps=$1B/s
+|reward=+2.4m Speed, $100b
+|grow_time=12h
+|biome=Cosmic|mps=1 b/s}}
+[[File:SpawnNoiseDivine.mp3|thumb|180px]]
+[[Category:Eggs]]                       (Spawn Noise)
+[[Category:Pets]]
+[[Category:Area]]
+
+=== Updates ===
+I wont divine kitsune
+
+=== Ventinal ===
+{{Detail
+|pet_image=Ventinal.png
+|pet_name=Ventinal
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Rift
+|mps=$585K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Vespera ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=}}
+[[Category:Pets]]
+
+=== Vexlet ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Viridian Prowler ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+

@@ -1,0 +1,380 @@
+=== Aurora Stag ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Axolotl ===
+{{Detail
+|pet_image=Axolotl.png
+|pet_name=Axolotl
+|egg_image=Axolotl Egg.png
+|egg_name=Axolotl Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Lake]]
+|mps=$2.8K/s
+|reward=+4k Speed, $280k
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Baby Aurora Dragon ===
+{{Detail
+|pet_image=Baby_Aurora_Dragon.png
+|pet_name=Baby Aurora Dragon 
+|egg_image=Dragon Egg.png
+|egg_name=Dragon Egg
+|description=Compensation gift
+|rarity=Legendary
+|rarity_class=legendary
+|mps=5M/s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Bananita Dolphinita ===
+{{Detail
+|pet_image=Bananita_Dolphinita.png
+|pet_name=Bananita Dolphinita
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=
+|mps=$400/s
+|grow_time=35s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Bear ===
+{{Detail
+|pet_image=Bear.png
+|pet_name=Bear
+|egg_image=Bear Egg.png
+|egg_name=Bear Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Forest]]
+|mps=$240/s
+|reward=+820 Speed, $24k
+|grow_time=2m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Bell Scream ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=.}}
+[[Category:Pets]]
+
+=== Beluga Whale ===
+{{Detail
+|pet_image=Beluga_Whale.png
+|pet_name=Beluga Whale
+|egg_image=Beluga Whale Egg.png
+|egg_name=Beluga Whale Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Abyss Ocean]]
+|mps=$850K/s
+|reward=+126k Speed, $85m
+|grow_time=12m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Belula Beluga ===
+{{Detail
+|pet_image=Belula_Beluga.png
+|pet_name=Belula Beluga
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|mps=$40K/s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Ben ===
+
+
+te queirou
+
+=== Bergserker ===
+{{Detail|pet_image=Bergserker.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Biohazard Egg ===
+
+
+=== Biomes ===
+<templatestyles src="Template:Zones/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Biomes</div>
+<p class="sae-callout-body">'''Biomes''' are different areas in ''Steal an Egg'' where players can find and steal [[Eggs]]. Each biome is progressively farther from the player's base and generally contains stronger Guardians and better Eggs.</p>
+<p class="sae-callout-body">Each biome has progressively higher speed requirements, with bigger eggs slowing you down and requiring even more than what is listed. Speed can be increased by training on the [[Treadmill]].</p>
+</div>
+
+<div class="sae-callout-box">
+{| class="sae-table" style="text-align:center; width:100%;"
+!Image
+!Biomes
+!Speed requirement
+!Guardian
+!Description
+|-
+|[[File:Forest.png|200px]]
+|[[Forest]]
+|
+|[[Chicken]]
+|A simple forest biome, and the first biome located closest to the player's base.
+|-
+|[[File:Lake.png|200px]]
+|[[Lake]]
+|900
+|[[Swan]]
+|A lake biome containing eggs of both '''land''' and '''aquatic animals'''.
+|-
+|[[File:Desert.png|200px]]
+|[[Desert]]
+|10K
+|[[Scorpion]]
+|The scorching desert biome also has '''a pyramid''' scattered throughout.
+|-
+|[[File:Jungle.png|200px]]
+|[[Jungle]]
+|40K
+|[[Tiger]]
+|A dense forest teeming with '''ferocious animals'''.
+|-
+|[[File:Snow.png|200px]]
+|[[Snow]]
+|170K
+|[[Yeti]]
+|A biome covered in '''snow''' and '''ice'''.
+|-
+|[[File:Volcano.png|200px]]
+|[[Volcano]]
+|700K
+|[[Cerberus]]
+|A biome of a '''volcano''', '''lava''', and '''scorching magma'''.
+|-
+|[[File:Abyss Ocean.png|200px]]
+|[[Abyss Ocean]]
+|2.5M
+|[[Beluga Whale]]
+|Hidden deep within the ocean lies '''Dr. Scramble's mysterious cave'''.
+|-
+|[[File:Prehistoric.png|200px]]
+|[[Prehistoric]]
+|18M
+|[[T-Rex]]
+|Prehistoric land that was home to creatures called '''dinosaurs'''.
+|-
+|[[File:Stormlands.jpg|100px]]
+|[[Stormlands]]
+|150M
+|[[Tempest Bull]]
+|
+|-
+|[[File:Cosmic.png|200px]]
+|[[Cosmic]]
+|700M
+|[[Cosmic Skeleton Boss]]
+|The wondrous space biome is home to '''mysterious life forms from another world'''.
+|-
+|[[File:Cherry Blossom.png|200px]]
+|[[Cherry Blossom]]
+|2.5B
+|[[Oni Tiger]]
+|The cherry blossom garden creates an atmosphere reminiscent of '''Japan''', with '''torii gate''' adorning the entrance.
+|-
+|[[File:Titan Temple.png|200px]]
+|[[Titan Temple]]
+|7B
+|[[Gorilla King]]
+|A South American rainforest biome where the sacred '''temple of the Titan''' resides.
+|-
+|[[File:AngelsDemons.png|200px]]
+|[[Angels & Demons]]
+|20B
+|[[ArchAngel]], [[World Burner]]
+|The biome furthest from the player's base, which randomly appears in 1 of  3 forms: '''Angels''', '''Demons''', or both '''Angels & Demons'''. A '''Secret Shrine''' is hidden within the waterfall of any of these 3 locations.
+|-
+|[[File:Enchanted Forest.png|100px]]
+|[[Enchanted Forest]]
+|50B
+|[[Celestial Sunlion]]
+|
+|-
+|[[File:Alien.jpg|100px]]
+|[[Alien Planet]]
+|150B
+|[[Obsidian Rex]]
+|
+|}
+<big>Limited time</big>
+<div class="sae-callout-box">
+{| class="sae-table" style="text-align:center; width:100%;"
+!Image
+!Biomes
+!Speed requirement
+!Guardian
+!Description
+|-
+|[[File:Tundra.webp|100px]]
+|[[Tundra]]
+|300B
+|
+|
+|}
+</div>
+<div class="sae-callout-box">
+<p class="sae-callout-body">As players travel farther from their base, the Speed requirements and difficulty increase. In general, farther biomes provide access to more valuable and rarer Eggs.</p>
+
+<div class="sae-callout-tip">'''Tips'''<br>
+- Train Speed before attempting a new biome.<br>
+- Having enough Speed to enter a biome does not necessarily mean you have enough Speed to safely return with a large Egg.<br>
+- Upgrade your [[Treadmill]] to make reaching later biomes easier.<br>
+- Later biomes have much stronger Guardians, so plan your route before stealing an Egg.<br>
+- [[Angels & Demons]] should be considered an end-game biome because of its '''20B Speed''' requirement.
+</div>
+</div>
+
+=== Bird ===
+{{Detail
+|pet_image=Bird.png
+|pet_name=Bird
+|egg_image=Bird Egg.png
+|egg_name=Bird Egg
+|description=
+|rarity=Uncommon
+|rarity_class=uncommon
+|biome=[[Forest]]
+|mps=$8/s
+|reward=+500 Speed, $800
+|grow_time=25s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Bladehide ===
+{{Detail
+|pet_image=Bladehide.png
+|pet_name=Bladehide
+|egg_image=Bladehide Egg.png
+|egg_name=Bladehide Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Titan Temple]]
+|mps=$750k/s
+|reward=+4.8m Speed, $75m
+|grow_time=9m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== BloodBloom ===
+{{Detail
+|pet_image=BloodBloom.webp
+|pet_name=BloodBloom
+|egg_image=BloodBloom Egg.webp
+|egg_name=BloodBloom Egg
+|description=
+|rarity=Secert
+|rarity_class=secret
+|biome=Halloween Dimension
+|mps=$450M/s
+|reward=$45B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Bloomfin ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Bloomspire ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Bomboclat Crocolat ===
+{{Detail
+|pet_image=Bomboclat_Crocolat.png
+|pet_name=Bomboclat Crocolat
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=
+|mps=$20M/s
+|grow_time=1h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Bone Emperor ===
+{{Detail
+|pet_image=Bone Emperor.webp
+|pet_name=Bone Emperor
+|egg_image=Halloween Egg.png
+|egg_name=Halloween Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=Halloween Dimension
+|mps=$7.5B/s
+|reward=$750B
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Boreal Coil ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+

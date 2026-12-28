@@ -1,0 +1,317 @@
+=== Ghost Fish ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|rarity=Eternal|rarity_class=eternal|description=There is a chance of getting from fishing|egg_image=|egg_name=No egg}}
+[[Category:Pets]]
+
+=== Ghost Reaper ===
+{{Detail
+|pet_image=Ghost Reaper.webp
+|pet_name=Ghost Reaper
+|egg_image=Ghost Reaper Egg.webp
+|egg_name=Ghost Reaper Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Halloween Dimension
+|mps=$300M/s
+|reward=$30B
+|grow_time=7 hours
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Giant Sloth ===
+{{Detail|pet_image=Giant Sloth.png}}
+[[Category:Pets]]
+
+=== Gigantus ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Glacialguana ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Glacier Claw ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Glacier Elk ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|rarity=Cosmic|mps=$175M/s}}
+[[Category:Pets]]
+
+=== Glacier Walrus ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|mps=$60M/s|rarity=Cosmic}}
+[[Category:Pets]]
+
+=== Glacierfin ===
+{{Detail|pet_image=Glacierfin.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Glacierhorn Rhino ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|reward=$2B/s|grow_time=3 hour|rarity=Secret|mps=$2B/s}}
+[[Category:Pets]]
+
+=== Glacigon ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Glyptodon ===
+{{Detail
+|pet_image=Glyptodon.png
+|pet_name=Glyptodon
+|egg_image=Extinction Egg.png
+|egg_name=Extinction Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Extinction Egg
+|mps=$22.5K/s
+|reward=$2.2m
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Extinction Egg]]
+
+=== Gobble King ===
+[[File:The Gobble King.png|300px|thumb|right|The Gobble King]]
+= King Gobble =
+'''King Gobble''' is a Divine-rarity pet in ''Steal an Egg''. It was introduced in '''Update 14: Turkey Takeover''' as part of the Thanksgiving-themed Turkey Rampage event.
+
+King Gobble is based on the giant turkey boss of the same name.
+
+== Pet Information ==
+{| class="fandom-table"
+!Attribute
+!Details
+|-
+|Name
+|King Gobble
+|-
+|Rarity
+|Divine
+|-
+|Base Income
+|$13.5B/s
+|-
+|Obtain Method
+|Turkey Rampage
+|-
+|Update
+|Update 14: Turkey Takeover
+|}
+
+== Appearance ==
+King Gobble appears as a turkey wearing a golden crown and a red cape with white fur trim.
+
+== How to Obtain ==
+King Gobble can be obtained as a very rare reward for defeating either the normal King Gobble boss or the Golden King Gobble boss during Turkey Rampage.
+
+The boss encounters are scheduled at :15 and :45 every hour. Defeating the boss does not guarantee the pet.
+
+The exact pet drop chance has not been reliably confirmed.
+
+== Income ==
+King Gobble has a reported base income of '''$13.5 billion per second'''.
+
+Its actual income can vary depending on its weight and mutations.
+
+== Trivia ==
+
+* King Gobble is a Divine-rarity pet.
+* It was introduced in Update 14.
+* It is associated with the Turkey Takeover event.
+* Its appearance includes a golden crown and a red cape.
+* The Golden King Gobble is a separate boss variant.
+* King Gobble is one of the rewards associated with Turkey Rampage.
+
+=== Golden Tyrant ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Gorilla ===
+{{Detail
+|pet_image=Gorilla.png
+|pet_name=Gorilla
+|egg_image=Gorilla Egg.png
+|egg_name=Gorilla Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Jungle]]
+|mps=$4.8K/s
+|reward=+9.9k Speed, $480k
+|grow_time=2m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Gorilla King ===
+{{Detail
+|pet_image=Gorilla_King.png
+|pet_name=Gorilla King
+|egg_image=Gorilla King Egg.png
+|egg_name=Gorilla King Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Titan Temple]]
+|mps=$880M/s
+|grow_time=9h
+|reward=$88b, +5,4m speed}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+[[Category:Eternal]]
+
+=== Gorillastein ===
+{{Detail
+|pet_image=Abomination Kong.webp
+|pet_name={{PAGENAME}}
+|egg_image=Abomination Kong Egg.webp
+|egg_name={{PAGENAME}} Egg
+|description=
+|rarity= Eternal
+|rarity_class= eternal
+|biome=Halloween Dimension
+|mps=$3.5B/s
+|reward=$350B
+|grow_time=
+}}
+[[Category:Pets]]
+
+=== Grave Cerberus ===
+{{Detail
+|pet_image=Grave Cerberus.webp
+|pet_name=Grave Cerberus
+|egg_image=Halloween Egg.png
+|egg_name=Halloween Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Halloween Dimension
+|mps=$450M/s
+|reward=$45B
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Graveyard Brute ===
+{{Detail
+|pet_image=Graveyard Brute.webp
+|pet_name=Graveyard Brute
+|egg_image=Graveyard Brute Egg.png
+|egg_name=Graveyard Brute Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Halloween Dimension
+|mps=$75M/s
+|reward=$7.5B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Halloween ===
+[[File:Halloween.jpg|200px]]
+Halloween Dimension, a new area accessible through the spooky portal at spawn. The dimension contains three new biomes, each with six pets to discover. Explore the Graveyard, Haunted Swamp, and Abandoned Manor.
+
+==Echo the Ghost Dog quest==
+Echo the Ghost Dog has lost his memories and needs your help to reunite with his owner. Complete his quest by finding four missing items scattered throughout the Halloween Dimension. You can find Echo on the left side of the map, in the Graveyard area, near three distinct crypts.
+
+Find Echo: Enter the Halloween Dimension and look for him in the Graveyard biome.
+Collect his missing items: Search for the collar, dog bone, plushy rabbit toy, and ghost photo.
+Return the items: Bring all four objects back to Echo to progress his quest.
+Follow Echo: Accompany him to the Ghost Fisherman near the pier.
+Get the Haunted Rod: Speak to the fisherman to receive the rod.
+Complete the fishing minigame: Cast your rod at the glowing ripples and navigate the underwater course toward the treasure chest.
+Obtain the Phantom Express Ticket: Reach the end of the minigame to receive your ticket.
+
+==Phantom Express==
+The Phantom Express is another major feature in the Halloween update. Once you have the Phantom Express Ticket, you can board the haunted train and travel to a new area filled with spirits.
+
+The Phantom Express arrives every 30 minutes, on the hour and half-hour. Have your ticket ready before the train arrives.
+
+==Blood Moon==
+The Blood Moon is a special Halloween event that increases the Candy Corn you earn from enemies.
+
+When the event is active, enemies in the Halloween Dimension drop 2x Candy Corn, making it a good opportunity to stock up on event currency.
+==Pumpkin Collection==
+The Pumpkin Collection event adds another way to earn Candy Corn. During the event, pumpkins roam freely around the map, and your goal is to catch them and bring them to the Pumpkin altar.
+
+Your final reward depends on your leaderboard position. You can win the following prizes:
+
+🥇1st place	1,000
+🥈2nd place	750
+🥉3rd place	500
+==Pumpkin Boss==
+Halloween Part 2 update introduces a new Pumpkin boss fight with two phases:
+
+First, against Pumpkin Brute.
+Then, against Pumpkin King.
+You’ll need to dodge their attacks and work with other players to defeat both bosses.
+
+Phase 1: Pumpkin Brute
+During the first phase, Pumpkin Brute uses several attacks to knock players down or trap them. Watch for the following:
+
+Ground Slam: A short-range radial attack.
+Bursting Vines: Vines trap players in a small area.
+Pumpkin Bombs: Explosive pumpkins create small area-of-effect blasts.
+High-Speed Dash: Pumpkin Brute dashes forward and knocks down players in its path.
+Frontal Slash: A wide attack that covers roughly 150 degrees in front of the boss.
+
+Phase 2: Pumpkin King and regeneration
+In the second phase, you’ll face Pumpkin King, who introduces an additional attack and eventually regenerates health behind a protective shield.
+
+Pumpkin Minions: Pumpkin King periodically summons small pumpkin minions.
+Regeneration and shield: When Pumpkin King retreats to regenerate its health, it activates a protective shield. You’ll need to activate the nearby cannons to break through the shield, stun the boss, and deal significant damage.
+Cannon mechanic: First, clear the roots blocking the cannons by hitting them. Once the cannons are working, use them to lower Pumpkin King’s shield and remove a large chunk of its health while it is stunned.
+
+You can finally enter the Abandoned Manor in the Halloween Part 2 update. However, you need to find a key hidden in a secret fishing area before you can unlock the manor door.
+
+How to get the Manor Key
+Follow these steps to find the underground fishing area and obtain the Manor Key:
+
+Board the Phantom Express: Use your Phantom Express Ticket to travel to Forgotten Town.
+Find the hidden whirlpool: Look for a glowing whirlpool in the nearby lake, just beyond the town.
+Enter the secret fishing area: Jump into the whirlpool to reach the underground area.
+Find NPC Gus: Speak to Gus, who explains that he has lost the Manor Key.
+Fish for the key: Use your Haunted Rod in the underground fishing area until you obtain the Manor Key.
+
+==Divine Fusion Machine==
+Halloween Part 2 update introduces a secret Divine Fusion Machine inside the Abandoned Manor. It allows players to create the new Divine Cursed Monarch by combining specific pets with another player.
+
+Where to find the Divine Fusion Machine
+After unlocking the Abandoned Manor, head inside and go to the second floor. The Fusion Machine is located in an upstairs room.
+
+Fusion requires two players and four pets total. 
+
+Each player must provide:
+
+1x Eternal [[Ghost Fish]].
+1x Divine [[Voidseer Pumpkin]].
+
+==Hollow event==
+The Halloween event also includes the Hollow racing event, where you can earn an exclusive badge by winning races.
+==Headless Horseman track==
+unlock the exclusive Headless Horseman Egg by collecting 750,000 Candy Corn.
+[[Category:Events]]
+

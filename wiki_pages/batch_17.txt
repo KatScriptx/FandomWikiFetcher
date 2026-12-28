@@ -1,0 +1,418 @@
+=== Swan ===
+{{Detail
+|pet_image=Swan.png
+|pet_name=Swan
+|egg_image=Swan Egg.png
+|egg_name=Swan Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Lake
+|mps=$320/s
+|reward=+3.5k Speed, $32k
+|grow_time=2m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Swordfish ===
+{{Detail
+|pet_image=Swordfish.png
+|pet_name=Swordfish
+|egg_image=Swordfish Egg.png
+|egg_name=Swordfish Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Abyss Ocean
+|mps=$1.1K/s
+|reward=+81k Speed, $110k
+|grow_time=2m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== T-Rex ===
+{{Detail
+|pet_image=T-Rex.png
+|pet_name=T-Rex
+|egg_image=T-Rex Egg.png
+|egg_name=T-Rex Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Prehistoric
+|mps=$25M/s
+|reward=+420k Speed, $2.5b
+|grow_time=2h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== Tempest Bull ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Eternal|mps=215M/s|grow_time=6h 30m}}
+[[Category:Pets]]
+
+=== Terra Snapper ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Terrorbird ===
+{{Detail|pet_image=Terrorbird.png}}
+[[Category:Pets]]
+
+=== Thanksgiving ===
+<templatestyles src="Template:DrScrambleEvent/styles.css" />
+[[File:Thanksgiving.jpg|200px]]
+
+==Turkey Rampage==
+Every 30 minutes, at the 15 and 45-minute marks, the giant King Gobble appears and starts its rampage in a random biome.
+
+The goal of the event is to earn the most feathers by hitting King Gobble. If you win the event, you’ll also get an additional 500 feathers for first place. 
+
+To earn the most Feathers during the event:
+
+Before the event, prepare your loadout by placing only weapons as your hotkeys. Wait for Turkey Rampage to begin at the 15 and 45-minute marks. Find King Gobble when he appears in a particular biome and start smacking him. Look for red targets appearing on his body and hit them to earn 2× Feathers. To attack King Gobble as many times as possible, rapidly switch between bats.
+
+During Turkey Rampage, King Gobble has a rare chance to spawn as a Golden variant. This version is more rewarding, as every hit against Golden King Gobble grants 2× Feathers. Defeating Golden King Gobble also rewards an exclusive weapon, the Turkey Drumstick. 
+
+
+<div class="sae-callout-box">
+<div class="sae-callout-title"></div>
+<p class="sae-callout-body"></p>
+
+<div class="sae-shop-grid">
+
+<div class="sae-shop-card sae-shop-featured">
+<div class="sae-shop-card-icon">[[File:Maple.webp|link=]]</div>
+<div class="sae-shop-card-name">Mutation</div>
+<div class="sae-shop-card-badge">10%</div>
+<div class="sae-shop-card-price">200</div>
+</div>
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon"></div>
+<div class="sae-shop-card-name">Turkey Base Skin</div>
+<div class="sae-shop-card-price">5,500</div>
+</div>
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Cornuclaw.webp|link=]]</div>
+<div class="sae-shop-card-name">Cornuclaw Egg</div>
+<div class="sae-shop-card-price">7,500</div>
+</div>
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Mapleleaf Moose.webp|link=]]</div>
+<div class="sae-shop-card-name">Mapleleaf Moose Egg</div>
+<div class="sae-shop-card-price">22,500</div>
+</div>
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Speed Booster.png|link=]]</div>
+<div class="sae-shop-card-name">1.25x Speed</div>
+<div class="sae-shop-card-badge">5m</div>
+<div class="sae-shop-card-price">400</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Treadmill Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Treadmill Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">1,200</div>
+</div>
+
+</div>
+</div>
+[[Category:Events]]
+
+=== The Abominable ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|rarity=Divine|mps=$20B/s}}
+[[Category:Pets]]
+
+=== Three Headed Chicken ===
+{{Detail
+|pet_image=Three Headed Chicken.png
+|pet_name=Three Headed Chicken
+|egg_image=Experimental Egg.png
+|egg_name=Experimental Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Experimental Egg
+|mps=$165M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Experimental Egg]]
+
+=== Thundercoil ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Secret|mps=42M/s|grow_time=3h}}
+[[Category:Pets]]
+
+=== Thundercrab ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|mps=1.9M/s|grow_time=12m|rarity=Cosmic}}
+[[Category:Pets]]
+
+=== Thunderwool ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Epic|mps=1.3K/s|grow_time=1m 45s}}
+[[Category:Pets]]
+
+=== Tideler ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Tideler|rarity=Secret|biome=Alien Planet|mps=$2.8B/s|reward=$280B, 200M Speed}}
+[[Category:Pets]]
+
+=== Tiger ===
+{{Detail
+|pet_image=Tiger.png
+|pet_name=Tiger
+|egg_image=Tiger Egg.png
+|egg_name=Tiger Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Jungle
+|mps=$28K/s
+|reward=+14.4k Speed, $2.8m
+|grow_time=6m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Titan Temple ===
+
+
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Titan Temple.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Titan Temple</div>
+<div class="sae-zone-sub">'''Titan Temple''' is a biome in ''Steal an Egg'', with a 7B Speed requirement.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">7,000,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Titan Temple Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:TitanTempleGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Titan Temple Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Spideron" data-rarity="Legendary" data-mps="$95K/s" data-rewards="Unconfirmed">[[Spideron| ]][[File:Spideron.png|link=]]<div class="sae-items-name">Spideron</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Crustacia" data-rarity="Legendary" data-mps="$130K/s" data-rewards="Unconfirmed">[[Crustacia| ]][[File:Crustacia.png|link=]]<div class="sae-items-name">Crustacia</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Bladehide" data-rarity="Mythic" data-mps="$750K/s" data-rewards="Unconfirmed">[[Bladehide| ]][[File:Bladehide.png|link=]]<div class="sae-items-name">Bladehide</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Mantaris" data-rarity="Cosmic" data-mps="$11M/s" data-rewards="Unconfirmed">[[Mantaris| ]][[File:Mantaris.png|link=]]<div class="sae-items-name">Mantaris</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Rhinotaur" data-rarity="Cosmic" data-mps="$17.5M/s" data-rewards="Unconfirmed">[[Rhinotaur| ]][[File:Rhinotaur.png|link=]]<div class="sae-items-name">Rhinotaur</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Mutant Shark" data-rarity="Secret" data-mps="$215M/s" data-rewards="Unconfirmed">[[Mutant Shark| ]][[File:Mutant_Shark.png|link=]]<div class="sae-items-name">Mutant Shark</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Gorilla King" data-rarity="Eternal" data-mps="$880M/s" data-rewards="Unconfirmed">[[Gorilla King| ]][[File:Gorilla_King.png|link=]]<div class="sae-items-name">Gorilla King</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Nightflame" data-rarity="Divine" data-mps="$3B/s" data-rewards="Unconfirmed">[[Nightflame| ]][[File:Nightflame.png|link=]]<div class="sae-items-name">Nightflame</div></div>
+
+</div>
+</div>
+</div>
+</div>
+[[Category:Biomes]]
+
+=== Titan Zero ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]Titan Zero
+= Titan Zero =
+'''Titan Zero''' is a Divine-rarity pet in ''Steal an Egg''. It was introduced in '''Update 16: A Strange Chill''' and can hatch from the '''Bounty Egg'''.
+
+Titan Zero has a reported base income of '''$20 billion per second''', making it a highly valuable pet.
+
+== Pet Information ==
+{| class="fandom-table"
+!Attribute
+!Details
+|-
+|Name
+|Titan Zero
+|-
+|Rarity
+|Divine
+|-
+|Egg
+|Bounty Egg
+|-
+|Base Income
+|$20B/s
+|-
+|Hatch Chance
+|0.1% (1 in 1,000)
+|-
+|Update
+|Update 16 – A Strange Chill
+|}
+
+== Appearance ==
+Titan Zero is depicted as a dark, heavily armored creature with glowing blue crystals and bright energy-like streaks.
+
+== How to Obtain ==
+Titan Zero can be obtained by hatching a Bounty Egg, which was introduced during the A Strange Chill event.
+
+Its reported hatch chance is '''0.1%''', making it an extremely rare hatch.
+
+== Mutations ==
+Titan Zero's income can increase significantly through mutations. For example, its estimated income with a Rainbow mutation is '''$70B/s'''.
+
+== Trivia ==
+
+* Titan Zero is classified as Divine rarity.
+* Its reported base income is $20B/s.
+* It has a reported hatch chance of just 0.1%.
+* It was introduced in Update 16.
+
+=== Toadstool ===
+{{Detail
+|pet_image=Toadstool.webp
+|pet_name=Toadstool
+|egg_image=Toadstool Egg.webp
+|egg_name=Toadstool Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Halloween Dimension
+|mps=$1.6M/s
+|reward=$160M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Tob Tobi Tob Tob ===
+{{Detail
+|pet_image=Tob_Tobi_Tob_Tob.png
+|pet_name=Tob Tobi Tob Tob
+|egg_image=Tob Tobi Tob Tob Egg.png
+|egg_name=Tob Tobi Tob Tob Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Desert
+|mps=$325/s
+|reward=+9.9k Speed, $32.5k
+|grow_time=1m 15s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Tombstone Bear ===
+{{Detail
+|pet_image=Tombstone Bear.webp
+|pet_name=Tombstone Bear
+|egg_image=Halloween Egg.png
+|egg_name=Halloween Egg
+|description=
+|rarity= Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$6M/s
+|reward=$600M
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Toro ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Toro.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Toro}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Toro Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Toro Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|mythic}}}">{{{rarity|Mythic}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|Demon}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$1.2m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+4m speed, $125m}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">8m</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+

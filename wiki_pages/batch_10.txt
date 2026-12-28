@@ -1,0 +1,280 @@
+=== Luminous Terra Snapper ===
+
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png}}
+
+=== Main Page ===
+#REDIRECT [[Steal An Egg Wiki]]
+
+=== Mammoth ===
+{{Detail
+|pet_image=Mammoth.png
+|pet_name=Mammoth
+|egg_image=Mammoth Egg.png
+|egg_name=Mammoth Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Snow]]
+|mps=$42K/s
+|reward=+19.2k Speed, $4.2m
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+
+=== Mangolini Parrochini ===
+{{Detail
+|pet_image=Mangolini_Parrochini.png
+|pet_name=Mangolini Parrochini
+|egg_image=Brainrot Egg.png
+|egg_name=Brainrot Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=
+|mps=$800K/s
+|grow_time=10m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mantaris ===
+{{Detail
+|pet_image=Mantaris.png
+|pet_name=Mantaris
+|egg_image=Mantaris Egg.png
+|egg_name=Mantaris Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Titan Temple]]
+|mps=$11M/s
+|reward=+3.4m Speed, $1.1b
+|grow_time=17m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Mapleleaf Moose ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Mawbreaker ===
+{{Detail
+|pet_image=Mawbreaker.png
+|pet_name=Mawbreaker
+|egg_image=Riftbeasts Egg.png
+|egg_name=Riftbeasts Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=
+|mps=$60M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Mecha Chompa ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Mecha Crawler ===
+{{Detail
+|pet_image=Mecha_Crawler.png
+|pet_name=Mecha Crawler
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$320M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Crocodon ===
+{{Detail
+|pet_image=Mecha_Crocodon.png
+|pet_name=Mecha Crocodon
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$680M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Dreadscale ===
+{{Detail
+|pet_image=Mecha_Dreadscale.png
+|pet_name=Mecha Dreadscale
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$4B/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Froggo ===
+{{Detail
+|pet_image=Mecha_Froggo.png
+|pet_name=Mecha Froggo
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$155M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Krakenoid ===
+{{Detail
+|pet_image=Mecha_Krakenoid.png
+|pet_name=Mecha Krakenoid
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$1B/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Scorpio ===
+{{Detail
+|pet_image=Mecha_Scorpio.png
+|pet_name=Mecha Scorpio
+|egg_image=Mecha Egg.png
+|egg_name=Mecha Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$45M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Mecha Scrambler ===
+{{Detail
+|pet_image=Mecha Scrambler.png
+|pet_name=Mecha Scrambler
+|egg_image=Mecha Scrambler Egg.png
+|egg_name=Mecha Scrambler Egg
+|description=Mecha Scrambler is a secret boss drop from Dr. Scramble's Boss fight. The chances of dropping from each boss kill is 0.5%
+|rarity=Divine
+|rarity_class=divine
+|biome=
+|mps=$7.5B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Midnight Mimic ===
+{{Detail|pet_image={{PAGENAME}}.png|pet_name={{PAGENAME}}|description=Acquired from Pumpkin Boss admin abuse|rarity_class=Secret|egg_name=No egg|egg_image=}}
+[[Category:Pets]]
+
+=== Mimic Chest ===
+{{Detail
+|pet_image=Mimic Chest.webp
+|pet_name=Mimic Chest
+|egg_image=Mimic Chest Egg.png
+|egg_name=Mimic Chest Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Halloween Dimension
+|mps=$600K/s
+|reward=$60M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Moonveil Lynx ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Mosasaurus ===
+{{Detail
+|pet_image=Mosasaurus.png
+|pet_name=Mosasaurus
+|egg_image=Mosasaurus Egg.png
+|egg_name=Mosasaurus Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Prehistoric]]
+|mps=$180M/s
+|reward=+600k Speed, $18b
+|grow_time=6h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== Musical Ladybug ===
+{{Detail|rarity=Secret|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|rarity_class=Secret|description=Acquired from [https://en.wikipedia.org/wiki/Jonas_Brothers Jonas Brothers] concert|egg_image=|egg_name=No egg}}
+[[Category:Pets]]
+

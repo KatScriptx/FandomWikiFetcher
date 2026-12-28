@@ -1,0 +1,604 @@
+=== Void Angler ===
+{{Detail
+|pet_image=Void_Angler.png
+|pet_name=Void Angler
+|egg_image=Riftbeasts Egg.png
+|egg_name=Riftbeasts Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Rift
+|mps=$30K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Void Dragon ===
+{{Detail
+|pet_image=Void_Dragon.png
+|pet_name=Void Dragon
+|egg_image=Dragon Egg.png
+|egg_name=Dragon Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Dragon Lair
+|mps=$120M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Void Serpent ===
+{{Detail
+|pet_image=Void_Serpent.png
+|pet_name=Void Serpent
+|egg_image=Riftbeasts Egg.png
+|egg_name=Riftbeasts Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Rift
+|mps=$900M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Voidmaw ===
+{{Detail
+|pet_image=Voidmaw.png
+|pet_name=Voidmaw
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Rift
+|mps=$50K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Voidseer Pumpkin ===
+{{Detail
+|pet_image=Voidseer Pumpkin.webp
+|pet_name=Voidseer Pumpkin
+|egg_image=Voidseer Pumpkin Egg.webp
+|egg_name=Voidseer Pumpkin Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=Halloween Dimension
+|mps=$14B/s
+|reward=$1.4T
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+[[Category:Mutations]]
+
+=== Volcano ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Volcano.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Volcano</div>
+<div class="sae-zone-sub">'''Volcano''' is a dangerous volcanic biome.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">700,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Volcano Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:VolcanoGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Volcano Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Lava Gecko" data-rarity="Rare" data-mps="$180/s" data-rewards="+24K Speed, $18K">[[Lava Gecko| ]][[File:Lava Gecko.png|link=]]<div class="sae-items-name">Lava Gecko</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Lava Frog" data-rarity="Epic" data-mps="$850/s" data-rewards="+27K Speed, $85K">[[Lava Frog| ]][[File:Lava Frog.png|link=]]<div class="sae-items-name">Lava Frog</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Flaming Bull" data-rarity="Legendary" data-mps="$9.5K/s" data-rewards="+30K Speed, $950K">[[Flaming Bull| ]][[File:Flaming Bull.png|link=]]<div class="sae-items-name">Flaming Bull</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Lava Iguana" data-rarity="Legendary" data-mps="$11K/s" data-rewards="+36K Speed, $1.1M">[[Lava Iguana| ]][[File:Lava Iguana.png|link=]]<div class="sae-items-name">Lava Iguana</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Chillin Chilli" data-rarity="Mythic" data-mps="$55K/s" data-rewards="+33K Speed, $5.5M">[[Chillin Chilli| ]][[File:Chillin Chilli.png|link=]]<div class="sae-items-name">Chillin Chilli</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Cerberus" data-rarity="Secret" data-mps="$8M/s" data-rewards="+42K Speed, $800M">[[Cerberus| ]][[File:Cerberus.png|link=]]<div class="sae-items-name">Cerberus</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Phoenix" data-rarity="Eternal" data-mps="$85M/s" data-rewards="+48K Speed, $8.5B">[[Phoenix| ]][[File:Phoenix.png|link=]]<div class="sae-items-name">Phoenix</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Lava Dragon" data-rarity="Eternal" data-mps="$100M/s" data-rewards="+60K Speed, $10B">[[Lava Dragon| ]][[File:Lava Dragon.png|link=]]<div class="sae-items-name">Lava Dragon</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== Volt Giraffe ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Mythic|mps=150K/s|grow_time=6m}}
+[[Category:Pets]]
+
+=== Volt Platypus ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]
+= Volt Platypus =
+'''Volt Platypus''' is a Secret-rarity pet in ''Steal an Egg''. It was introduced in '''Update 16: A Strange Chill''' and can be obtained by hatching a Bounty Egg.
+
+It has a reported base income of '''$450 million per second''' and a hatch chance of '''8.9%'''.
+
+== Pet Information ==
+{| class="fandom-table"
+!Attribute
+!Details
+|-
+|Name
+|Volt Platypus
+|-
+|Rarity
+|Secret
+|-
+|Source Egg
+|Bounty Egg
+|-
+|Base Income
+|$450M/s
+|-
+|Hatch Chance
+|8.9%
+|-
+|Update
+|Update 16: A Strange Chill
+|}
+
+== Appearance ==
+Volt Platypus is depicted as a blue-and-yellow platypus with a glowing tail and a yellow antenna.
+
+== How to Obtain ==
+Volt Platypus can be obtained by hatching a Bounty Egg.
+
+Its reported hatch chance is '''8.9%''', making it one of the Secret pets available from this egg.
+
+== Income ==
+Volt Platypus has a reported base income of '''$450 million per second'''.
+
+Its actual income can vary depending on its weight and mutations.
+
+== Mutations ==
+Mutations can increase Volt Platypus's income.
+
+Some reported examples include:
+{| class="fandom-table"
+!Mutation
+!Estimated Income
+|-
+|Silver
+|$540M/s
+|-
+|Dark Matter
+|$1.125B/s
+|-
+|Rainbow
+|$1.575B/s
+|-
+|Enchanted
+|$1.2825B/s
+|-
+|Thunderous
+|$1.2375B/s
+|}
+
+== Trivia ==
+
+* Volt Platypus is a Secret-rarity pet.
+* It comes from the Bounty Egg.
+* Its reported hatch chance is 8.9%.
+* Its base income is $450M/s.
+* It was introduced in Update 16.
+* It has a blue-and-yellow appearance.
+
+=== Walrus ===
+{{Detail
+|pet_image=Walrus.png
+|pet_name=Walrus
+|egg_image=Walrus Egg.png
+|egg_name=Walrus Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Snow
+|mps=$600/s
+|reward=+14.4k Speed, $60k
+|grow_time=1m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+
+=== Weapons ===
+==Biomes==
+{| class="wikitable"
+! Image !! Name !!Power!! Extra reach!!Biomes
+|-
+|[[File:Bat.webp|100px]]
+|Bat
+|×1
+|0
+|
+|-
+|[[File:Forest Bat.webp|100px]]
+|Forest Bat
+|×1
+|0
+|[[Forest]]
+|-
+|[[File:Lake Bat.webp|100px]]
+|Lake Bat
+|×1.1
+|1.88
+|[[Lake]]
+|-
+|[[File:Desert Bat.webp|100px]]
+|Desert Bat
+|×1.21
+|3.75
+|[[Desert]]
+|-
+|[[File:Jungle Bat.webp|100px]]
+|Jungle Bat
+|×1.33
+|5.63
+|[[Jungle]]
+|-
+|[[File:Snow Bat.webp|100px]]
+|Snow Bat
+|×1.46
+|7.5
+|[[Snow]]
+|-
+|[[File:Volcano Bat.webp|100px]]
+|Volcano Bat
+|×1.61
+|9.38
+|[[Volcano]]
+|-
+|[[File:Abyss Ocean Bat.webp|100px]]
+|Abyss Ocean Bat
+|×1.77
+|11.3
+|[[Abyss Ocean]]
+|-
+|[[File:Prehistoric Bat.webp|100px]]
+|Prehistoric Bat
+|×1.95
+|13.1
+|[[Prehistoric]]
+|-
+|[[File:Cosmic Bat.webp|100px]]
+|Cosmic Bat
+|×2.14
+|15
+|[[Cosmic]]
+|-
+|[[File:Katana.webp|100px]]
+|Katana
+|×2.36
+|16.9
+|[[Cherry Blossom]]
+|-
+|[[File:Titan Axe.webp|100px]]
+|Titan Axe
+|×2.59
+|18.8
+|[[Titan Temple]]
+|-
+|[[File:Angelic Spear.webp|100px]]
+|Angelic Spear
+|
+|
+|[[Angels & Demons]]
+|-
+|[[File:Cricket's Banjo.webp|100px]]
+|Cricket's Banjo
+|
+|
+|Complete [[Jitterbug]] quest in [[Enchanted Forest]]
+|-
+|[[File:Forest Club.webp|100px]]
+|Forest Club
+|
+|
+|[[Enchanted Forest]]
+|}
+==Limited==
+{| class="wikitable"
+! Image !! Name !! Source 
+|-
+|[[File:Flyswatter.webp|100px]]||Flyswatter||[[Hungry Monster]]
+|-
+|[[File:Scrambler.png|100px]]||The Scrambler||[[Dr. Scramble Event]]
+|-
+|[[File:Dr. Scramble Sword.webp|100px]]||Dr. Scramble Sword||Complete the Dr. Scramble Index
+|-
+|[[File:Racing Bat.webp|100px]]||Racing Bat||[[Racing Event]]
+|-
+|[[File:Pumpkin Scythe.webp|100px]]||Pumpkin Scythe||[[Halloween]]
+|-
+|[[File:Electric Guitar.webp|100px]]||Electric Guitar||[https://en.wikipedia.org/wiki/Jonas_Brothers Jonas Brothers] LIVE! concert
+|-
+|[[File:Alien staff.webp|100px]]||Alien Staff||Open the Alien Vault inside the UFO using the four-digit password on the console note. The recorded example uses 4827.
+|-
+|[[File:Turkey Drumstick.webp|100px]]||Turkey Drumstick||[[Thanksgiving]]
+|}
+==Slick Rick==
+{| class="wikitable"
+! Image !! Name 
+|-
+|[[File:Enlightened Scythe.webp|100px]]||Enlightened Scythe
+|-
+|[[File:Blossom Katana.webp|100px]]||Blossom Katana
+|-
+|[[File:Coral Trident.webp|100px]]||Coral Trident
+|-
+|[[File:Dual Blades.webp|100px]]||Dual Blades
+|-
+|[[File:Mushroom Sword.webp|100px]]||Mushroom Sword
+|}
+
+=== Wendigo ===
+{{Detail
+|pet_image=Wendigo.png
+|pet_name=Wendigo
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Rift
+|mps=$15M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Werewolf ===
+{{Detail
+|pet_image=Werewolf.webp
+|pet_name=Werewolf
+|egg_image=Werewolf Egg.webp
+|egg_name=Werewolf Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Halloween Dimension
+|mps=$1.3B/s
+|reward=$130B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Whale Shark ===
+{{Detail
+|pet_image=Whale_Shark.png
+|pet_name=Whale Shark
+|egg_image=Whale Shark Egg.png
+|egg_name=Whale Shark Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Abyss Ocean
+|mps=$700K/s
+|reward=+108k Speed, $70m
+|grow_time=10m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Wheel Hamster ===
+{{Detail
+|pet_image=Wheel Hamster.png
+|pet_name=Wheel Hamster
+|egg_image=Experimental Egg.png
+|egg_name=Experimental Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Experimental Egg
+|mps=$450K/s
+|reward=$45M
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Experimental Egg]]
+
+=== Whiskers ===
+{{Detail
+|pet_image=Whiskers.webp
+|pet_name=Whiskers
+|egg_image=Whiskers Egg.webp
+|egg_name=Whiskers Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=Halloween Dimension
+|mps=$2K/s
+|reward=$200K
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Halloween Dimension]]
+
+=== Winged Lamb ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Winged Lamb.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Winged Lamb}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Winged Lamb Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Winged Lamb Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|mythic}}}">{{{rarity|Mythic}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|Angel}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$1.2m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+4m speed, $125m}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">8m</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== World Burner ===
+{{Detail
+|pet_image=World Burner.png
+|pet_name=World Burner
+|egg_image=World Burner Egg.png
+|egg_name=World Burner Egg
+|description=Please provide description for this page.
+|rarity=Divine
+|rarity_class=Divine
+|biome=Angels & Demons
+|mps=5B/s
+|reward=+600M speed, +$500B money
+|grow_time=18h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Angels & Demons]]
+
+=== World Eater ===
+{{Detail
+|pet_image=World_Eater.png
+|pet_name=World Eater
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Rift
+|mps=$500M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Xenorath ===
+{{Detail|pet_image={{PAGENAME}}.webp|description=This creature is the fusion of the Nebolouth Kraken and the Obsidian Rex. This creature has black details doing a reference to "Alien" Xenoform. The Xenorath also got two spikes in his medium part of the body. To get this you need to fish 7 parts of a door the open it and fuse a Nebolouth Kraken or an Obsidian Rex with other player.|rarity=Divine|biome=Alien Planet|mps=25 b/s|reward=1.2 b. speed|grow_time=18 h.}}
+[[Category:Pets]]
+
+=== Yeti ===
+{{Detail
+|pet_image=Yeti.png
+|pet_name=Yeti
+|egg_image=Yeti Egg.png
+|egg_name=Yeti Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Snow]]
+|mps=$5M/s
+|reward=+25.6k Speed, $500m
+|grow_time=1h 45m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+

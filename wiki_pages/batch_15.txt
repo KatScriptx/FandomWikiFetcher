@@ -1,0 +1,358 @@
+=== Shattered Drake ===
+{{Detail
+|pet_image=Shattered_Drake.png
+|pet_name=Shattered Drake
+|egg_image=Shattered Rift Egg.png
+|egg_name=Shattered Rift Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Rift
+|mps=$800M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Shattered Ram ===
+{{Detail
+|pet_image=Shattered_Ram.png
+|pet_name=Shattered Ram
+|egg_image=Shattered Rift Egg.png
+|egg_name=Shattered Rift Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Rift
+|mps=$8M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Shelltide Voyager ===
+{{Detail
+|pet_image=Shelltide Voyager.webp
+|pet_name=Shelltide Voyager
+|egg_image=Shelltide Voyager Egg.webp
+|egg_name=Shelltide Voyager Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Halloween Dimension
+|mps=$1.6B/s
+|reward=$160B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Shroom Crab ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]
+
+=== Skeletal Dunkleosteus ===
+{{Detail
+|pet_image=Skeletal Dunkleosteus.png
+|pet_name=Skeletal Dunkleosteus
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Skeletal Egg
+|mps=$2.5B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeletal Giant Sloth ===
+{{Detail
+|pet_image=Skeletal Giant Sloth.png
+|pet_name=Skeletal Giant Sloth
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Skeletal Egg
+|mps=$900M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeletal Gigantus ===
+{{Detail
+|pet_image=Skeletal Gigantus.png
+|pet_name=Skeletal Gigantus
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Skeletal Egg
+|mps=$4B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeletal Glyptodon ===
+{{Detail
+|pet_image=Skeletal Glyptodon.png
+|pet_name=Skeletal Glyptodon
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Skeletal Egg
+|mps=$550M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeletal Sabertooth ===
+{{Detail
+|pet_image=Skeletal Sabertooth.png
+|pet_name=Skeletal Sabertooth
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=Skeletal Egg
+|mps=$9B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeletal Terrorbird ===
+{{Detail
+|pet_image=Skeletal Terrorbird.png
+|pet_name=Skeletal Terrorbird
+|egg_image=Skeletal Egg.png
+|egg_name=Skeletal Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Skeletal Egg
+|mps=$750M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Skeletal Egg]]
+
+=== Skeleton Horse ===
+{{Detail
+|pet_image=Skeleton Horse.png
+|pet_name=Skeleton Horse
+|egg_image=Skeleton Horse Egg.png
+|egg_name=Skeleton Horse Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Demon
+|mps=$1.3B/s
+|reward=+200M Speed, $130B
+|grow_time=5h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Angels & Demons]]
+
+=== Sludeskipper ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}.webp}}[[Category:Pets]]
+
+=== Snake ===
+{{Detail
+|pet_image=Snake.png
+|pet_name=Snake
+|egg_image=Snake Egg.png
+|egg_name=Snake Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Desert
+|mps=$3.6K/s
+|reward=+10.8k Speed, $360k
+|grow_time=2m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Snow ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Snow.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Snow</div>
+<div class="sae-zone-sub">'''Snow''' is a frozen biome located farther along the map.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">170,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Snow Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:SnowGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Snow Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Penguin" data-rarity="Rare" data-mps="$140/s" data-rewards="+12.8K Speed, $14K">[[Penguin| ]][[File:Penguin.png|link=]]<div class="sae-items-name">Penguin</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Walrus" data-rarity="Epic" data-mps="$600/s" data-rewards="+14.4K Speed, $60K">[[Walrus| ]][[File:Walrus.png|link=]]<div class="sae-items-name">Walrus</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Polar Bear" data-rarity="Legendary" data-mps="$7K/s" data-rewards="+16K Speed, $700K">[[Polar Bear| ]][[File:Polar Bear.png|link=]]<div class="sae-items-name">Polar Bear</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Sabertooth Tiger" data-rarity="Mythic" data-mps="$35K/s" data-rewards="+17.6K Speed, $3.5M">[[Sabertooth Tiger| ]][[File:Sabertooth Tiger.png|link=]]<div class="sae-items-name">Sabertooth Tiger</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Mammoth" data-rarity="Mythic" data-mps="$42K/s" data-rewards="+19.2K Speed, $4.2M">[[Mammoth| ]][[File:Mammoth.png|link=]]<div class="sae-items-name">Mammoth</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="King Mammoth" data-rarity="Cosmic" data-mps="$400K/s" data-rewards="+22.4K Speed, $40M">[[King Mammoth| ]][[File:King Mammoth.png|link=]]<div class="sae-items-name">King Mammoth</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Yeti" data-rarity="Secret" data-mps="$5M/s" data-rewards="+25.6K Speed, $500M">[[Yeti| ]][[File:Yeti.png|link=]]<div class="sae-items-name">Yeti</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Ice Dragon" data-rarity="Eternal" data-mps="$85M/s" data-rewards="+32K Speed, $6.5B">[[Ice Dragon| ]][[File:Ice Dragon.png|link=]]<div class="sae-items-name">Ice Dragon</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== Snowy Owl ===
+{{Detail
+|pet_image=Snowy_Owl.png
+|pet_name=Snowy Owl
+|egg_image=Snowy Owl Egg.png
+|egg_name=Snowy Owl Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Cherry Blossom
+|mps=$7.5M/s
+|reward=+3.7m Speed, $750m
+|grow_time=15m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Soul Phantom ===
+{{Detail
+|pet_image=Soul Phantom.webp
+|pet_name=Soul Phantom
+|egg_image=Halloween Dimension Egg.png
+|egg_name=Halloween Dimension Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Halloween Dimension
+|mps=$2.5B/s
+|reward=$250B
+|grow_time= ~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Spark Pug ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name={{PAGENAME}}|biome=[[Stormlands]]|rarity=Legendary|mps=26K/s|grow_time=3m 30s}}
+[[Category:Pets]]
+
+=== Sparkfield ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+
+=== Spectral Prowler ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Spider ===
+{{Detail
+|pet_image=Spider.png
+|pet_name=Spider
+|egg_image=Spider Egg.png
+|egg_name=Spider Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Jungle
+|mps=$22K/s
+|reward=+12.6k Speed, $2.2m
+|grow_time=4m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+

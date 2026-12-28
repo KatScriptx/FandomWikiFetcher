@@ -1,0 +1,356 @@
+=== Mutant Shark ===
+{{Detail
+|pet_image=Mutant_Shark.png
+|pet_name=Mutant Shark
+|egg_image=Mutant Shark Egg.png
+|egg_name=Mutant Shark Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Titan Temple]]
+|mps=$215M/s
+|reward=+4.1m Speed, $21.5b
+|grow_time=3h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Mutations ===
+<templatestyles src="Template:Mutations/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Color Mutations</div>
+<p class="sae-callout-body">Color mutations, sometimes called '''auras''', change a pet's appearance and apply an income multiplier independent of its size. Every hatched pet has a chance to roll one of these variants, and rarer auras stack with a good size roll to push income far above a pet's base rate.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Color Mutations (Auras & Variants)</div>
+{| class="sae-table" style="text-align:center; width:100%;"
+! Image !! Mutation !! Income multiplier !! Description & how to obtain
+|-
+| [[File:Rainbow.png|60px]] || '''Rainbow''' || x3.5 || Animated rainbow effect that continuously changes colors. Extremely rare hatch roll — roll weight 1 out of 100.
+|-
+| [[File:Aurora.webp|60px]] || '''Aurora''' || x3.2 ||Trade 300 Aurora Fragments at the Dragon Forge in Dragon World.
+|-
+| [[File:Frostbite (mutation).webp|60px]] || '''Frostbite''' || x3 ||Trade 400 Frostbite Fragments at the Dragon Forge in Dragon World.
+|-
+| [[File:Parasite.png|60px]] || '''Parasite''' || x3 || Not obtainable through normal hatch rolls. Comes from its own dedicated Parasite Egg, obtained through the feeding event.
+|-
+| [[File:Wanted.webp|60px]] || '''Wanted''' || x2.9 ||Exchange 200 Scrap at Gunner’s Workbench.
+|-
+| [[File:Maple.webp|60px]] || '''Maple''' || x2.9 ||Buy Maple Mutation for 200 Feathers in Turkey Shop.
+|-
+| [[File:Arctic.webp|60px]] || '''Arctic''' || x2.8 ||Trade 650 Arctic Fragments at the Dragon Forge in Dragon World.
+|-
+| [[File:Thunderous.webp|60px]] || '''Thunderous''' || x2.75 ||In the Stormheart Cave in Stormlands, trade 150 Sparks with Rumble at the Thunder Trade-In for one Thunderous Mutation. Put 3 Stormglass into the Storm Conductor to start a Storm Rush, then fly to collect Sparks.
+|-
+| [[File:Spectral.webp|60px]] || '''Spectral''' || x2.75 ||Trade 500 Souls.
+|-
+| [[File:Nitro.webp|60px]] || '''Nitro''' || x2.75 ||Buy Nitro Mutation in the race shop for 475 trophies.
+|-
+| [[File:Enchanted.webp|60px]] || '''Enchanted''' || x2.75 ||Craft Enchanted Essence at the Enchanted Mutation Shrine inside the tree: 240 Emerald, 115 Sapphire, 40 Amethyst and 1 Radiant Butterfly.
+|-
+| [[File:Scrambled.png|60px]] || '''Scrambled''' || x2.75 || Dr. Scramble’s Experiment Shop: 475 Samples.
+|-
+| [[File:Fractured.png|60px]] || '''Fractured''' || x2.75 || Not obtainable through normal hatch rolls. Can be applied to an egg with a Mutation Consumable for a 10% chance.
+|-
+| [[File:Blacklisted.webp|60px]] || '''Blacklisted''' || x2.5 ||Mutation consumable from Slick Rick.
+|-
+| [[File:Dark Matter.webp|60px]] || '''Dark Matter''' || x2.5 || 1,750 Void Pearls.
+|-
+| [[File:Abducted.webp|60px]] || '''Abducted''' || x2.5 || Exchange 500 UFO Debris with Paranoid Pete.
+|-
+| [[File:Musical.webp|60px]] || '''Musical''' || x2.5 ||Participate in the [https://en.wikipedia.org/wiki/Jonas_Brothers Jonas Brothers] LIVE! concert.
+|-
+| [[File:Golden.png|60px]] || '''Golden''' || x2.5 || Shiny metallic gold texture with coin particles. Roll weight 4 out of 100.
+|-
+| [[File:Great Bloom.png|60px]] || '''Spirit Bloom''' || x2.5 || Green spiritual effect. Currently unobtainable via normal roll — obtained instead through the Sakura Incubator.
+|-
+| [[File:Sakura.png|60px]] || '''Bloom''' || x1.25 || Cherry blossom petal particles. Likely gated behind the Sakura event rather than normal hatching.
+|-
+| [[File:Silver.png|60px]] || '''Silver''' || x1.2 || Shiny silver appearance with metallic reflections. Roll weight 6 out of 100.
+|}
+</div>
+<div class="sae-callout-box">
+<div class="sae-callout-title">Creature Sizes (Size / Weight Trait)</div>
+<p class="sae-callout-body">In ''Steal an Egg'', a creature's '''size''' is an independent trait from its color mutation, displayed as a weight in kg on the pet card. Size is rolled separately from color at hatch time, which is why the same pet can appear as, for example, a Golden Giant or a plain Huge with no color mutation at all.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Stacking Mutations and Sizes</div>
+<p class="sae-callout-body">A pet's weight has a major effect on final income, since size rolls are easier to obtain than rare color mutations.</p>
+<p class="sae-callout-body">Final income is calculated by multiplying the base rate by both the color multiplier and the size multiplier:</p>
+<p class="sae-callout-body"><math>\text{Final Income} = \text{Base Income} \times \text{Mutation(s) Multiplier} \times \text{Size Multiplier}</math></p>
+<p class="sae-callout-body"></p><br>
+<p class="sae-callout-body">To be more specific, each pet has a hidden base weight that correlates with their base income. Any pet under 125x the base weight is valued using this formula:</p><br>
+<p class="sae-callout-body"><math display="inline">Money/s= Base Value * (Actual Weight/Base Weight)^{37/60} * Mutation Multiplier(s)</math></p><br>
+<p class="sae-callout-body">Once a pet is above 125x the secret base weight, the game begins to apply diminishing returns. The formula is as follows:<br><br></p><p class="sae-callout-body"><math>Money/s= Base Value *  Mutation Multiplier(s) * (Actual Weight/Base Weight)^{2/5} * 125^{13/60}</math></p><br><p class="sae-callout-body">This is a complex way to say that when you hatch an egg 100x base weight, you'll get ~17x base value, at 200x base weight it'll be ~23x and at 1000x base weight it'll be ~45x base value. The bigger eggs still continue to be worth more but the gain per kg becomes smaller and smaller.</p><br><p class="sae-callout-body">'''Combination examples:'''<br>
+- '''Normal:''' $100/s (base, no mutation)<br>
+- '''Golden + Giant:''' <math>100 \times 2.5 \times 3 = \mathbf{\$750/s}</math> (x7.5 total)<br>
+- '''Rainbow + Huge:''' <math>100 \times 3.5 \times 5 = \mathbf{\$1{,}750/s}</math> (x17.5 total)</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Sakura Incubator mutations</div>
+<p class="sae-callout-intro">Spirit Bloom and Bloom could only be applied through the Sakura Incubator during the Cherry Blossom event or found on random eggs during Admin Abuse. </p>
+<p class="sae-callout-intro">'''''(NOT CURRENTLY ACTIVE)''''' Follow these steps:</p>
+<p class="sae-callout-step">'''1. Unlock Cherry Blossom''' — Reach the required speed to enter the Cherry Blossom biome.</p>
+<p class="sae-callout-step">'''2. Collect Sakura Crystals''' — Gather crystals from the biome to charge the incubator.</p>
+<p class="sae-callout-step">'''3. Place a pet inside''' — Choose the pet you want to mutate before charging further.</p>
+<p class="sae-callout-step">'''4. Charge to the max threshold''' — Maxing out the charge doubles the chance for Spirit Bloom - from 5 to 10%.</p>
+[[Category:Mutations]]
+[[Category:Game Mechanics]]
+
+=== Mystaroo ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Nebuloth Kraken ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Nibbles 013 ===
+{{Detail
+|pet_image=Nibbles -013.png
+|pet_name=Nibbles #013
+|egg_image=Nibbles -013 Egg.png
+|egg_name=Nibbles #013 Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=
+|mps=$185K/s
+|reward=
+|grow_time=15m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Scramble]]
+
+=== Night Fang ===
+{{Detail
+|pet_image=Night Fang.webp
+|pet_name=Night Fang
+|egg_image=Halloween Egg.png
+|egg_name=Halloween Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Halloween Dimension
+|mps=$4M/s
+|reward=$16M
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Nightclaw ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Nightflame ===
+
+{{Detail
+|pet_image=Nightflame.png
+|pet_name=Nightflame
+|egg_image=Nightflame Egg.png
+|egg_name=Nightflame Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=[[Titan Temple]]
+|mps=$3B/s
+|grow_time=16h
+|reward=+6.8M Speed, +$300B}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Nimbus ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Stormy Egg}}
+[[Category:Pets]]
+
+=== Nuceodile ===
+{{Detail
+|pet_image=Nuceodile.png
+|pet_name=Nuceodile
+|egg_image=Biohazard Egg.png
+|egg_name=Biohazard Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=
+|mps=$5B/s
+|reward=
+|grow_time=5 mins
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Biohazard Egg]]
+
+=== Nuclear Mantis ===
+{{Detail
+|pet_image=Nuclear Mantis.png
+|pet_name=Nuclear Mantis
+|egg_image=Biohazard Egg.png
+|egg_name=Biohazard Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=
+|mps=$1.5B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Biohazard Egg]]
+
+=== Obsidian Rex ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Obsidian Rex|egg_name=Obsidian Rex Egg|description=The Obsidian Rex is one of the 4 divines you can find in alien planet. This pet is also the guardian of the zone. The Obsidian Rex makes 12.5 b/s being the 3rd best pet in alien planet. The Obsidian Rex is an ancient made of obsidian creature who has spikes, a big mouth with tons of sharp teeth and some purple details.|rarity_class=Divine.        Flying Ben|rarity=Divine|biome=Alien Planet|grow_time=61/78|mps=10000000009999000000000v00000000}}
+[[Category:Pets]]
+
+=== Octophant ===
+{{Detail
+|pet_image=Octophant.png
+|pet_name=Octophant
+|egg_image=Unstable Egg.png
+|egg_name=Unstable Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=
+|mps=$4B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Unstable Egg]]
+
+=== Oni Tiger ===
+{{Detail
+|pet_image=Oni Tiger.png
+|pet_name=Oni Tiger
+|egg_image=Oni Tiger Egg.png
+|egg_name=Oni Tiger Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Cherry Blossom]]
+|mps=$600M/s
+|reward=+5.4m Speed, $60b
+|grow_time=8h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+[[Category:Guardian]]
+
+=== Opal Emperor ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Orangutini Ananassini ===
+{{Detail
+|pet_image=Orangutini_Ananassini.png
+|pet_name=Orangutini Ananassini
+|egg_image=Orangutini Ananassini Egg.png
+|egg_name=Orangutini Ananassini Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Jungle]]
+|mps=$5.5K/s
+|reward=+10.8k Speed, $550k
+|grow_time=2m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Jungle]]
+
+=== Orca ===
+{{Detail
+|pet_image=Orca.png
+|pet_name=Orca
+|egg_image=Orca Egg.png
+|egg_name=Orca Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Abyss Ocean]]
+|mps=$80K/s
+|reward=+99k Speed, $8m
+|grow_time=6m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Ostrich ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png|pet_name={{PAGENAME}}|egg_name=No egg|rarity=Secret|rarity_class=Secret|description=Acquired from [[Racing Event]] admin abuse|egg_image=}}
+
+=== Parrotfish ===
+{{Detail
+|pet_image=Parrotfish.png
+|pet_name=Parrotfish
+|egg_image=Parrotfish Egg.png
+|egg_name=Parrotfish Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Abyss Ocean]]
+|mps=$220/s
+|reward=+72k Speed, $22k
+|grow_time=1m 15s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Patchwork Imp ===
+{{Detail
+|pet_image=Patchwork Imp.webp
+|pet_name=Patchwork Imp
+|egg_image=Patchwork Imp Egg.webp
+|egg_name=Patchwork Imp Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$20M/s
+|reward=$2B
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+

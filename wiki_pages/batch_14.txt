@@ -1,0 +1,348 @@
+=== Royal Skywhale ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Royal Skywhale|egg_name=Royal Skywhale Egg|rarity_class=divine|rarity=Divine|biome=Enchanted Forest|mps=$8B/s}}
+
+=== Royal Sphinx ===
+{{Detail
+|pet_image=Royal_Sphinx.png
+|pet_name=Royal Sphinx
+|egg_image=Royal Sphinx Egg.png
+|egg_name=Royal Sphinx Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Desert
+|mps=$280K/s
+|reward=+18k Speed, $28m
+|grow_time=30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Rubyhorn Beetle ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Sabertooth ===
+{{Detail
+|pet_image=Sabertooth.png
+|pet_name=Sabertooth
+|egg_image=Extinction Egg.png
+|egg_name=Extinction Egg
+|description=
+|rarity=Divine
+|rarity_class=divine
+|biome=Extinction Egg
+|mps=$5B/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Extinction Egg]]
+
+=== Sabertooth Tiger ===
+{{Detail
+|pet_image=Sabertooth_Tiger.png
+|pet_name=Sabertooth Tiger
+|egg_image=Sabertooth Tiger Egg.png
+|egg_name=Sabertooth Tiger Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Snow
+|mps=$35K/s
+|reward=+17.6k Speed, $3.5m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Snow]]
+
+=== Sacred Moth ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Sacred Moth.png}}}|link=]]</div><div class="sae-detail-title">{{{pet_name|Sacred Moth}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Sacred Moth Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Sacred Moth Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|cosmic}}}">{{{rarity|Cosmic}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|Angels}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$16m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+8m speed, $1.6b}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">15m</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== Salamander ===
+{{Detail
+|pet_image=Salamander.png
+|pet_name=Salamander
+|egg_image=Salamander Egg.png
+|egg_name=Salamander Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Cherry Blossom
+|mps=$74K/s
+|reward=+3m Speed, $7.4m
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Sand Spider ===
+{{Detail
+|pet_image=Sand_Spider.png
+|pet_name=Sand Spider
+|egg_image=Sand Spider Egg.png
+|egg_name=Sand Spider Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Desert
+|mps=$16K/s
+|reward=+12.6k Speed, $1.6m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Sapphire Leviathan ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Scarecrow ===
+{{Detail
+|pet_image=Scarecrow.webp
+|pet_name=Scarecrow
+|egg_image=Halloween Dimension Egg.png
+|egg_name=Halloween Dimension Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Halloween Dimension
+|mps=$3M/s
+|reward=$300M
+|grow_time=~10sec
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Halloween Dimension]]
+
+=== Scorched Dragon ===
+{{Detail
+|pet_image=Scorched_Dragon.png
+|pet_name=Scorched Dragon
+|egg_image=Scorched Dragon Egg.png
+|egg_name=Scorched Dragon Egg
+|description=
+|rarity=Secret
+|rarity_class=Secret
+|biome=Dragon Lair 
+|mps=$35M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== Scorpio ===
+{{Detail
+|pet_image=Scorpio.png
+|pet_name=Scorpio
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=Monster
+|rarity_class=monster
+|biome=Event
+|mps=$10K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Scorpion ===
+{{Detail
+|pet_image=Scorpion.png
+|pet_name=Scorpion
+|egg_image=Scorpion Egg.png
+|egg_name=Scorpion Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Desert
+|mps=$18.5K/s
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Shadow Dragon ===
+{{Detail
+|pet_image=Shadow_Dragon.png
+|pet_name=Shadow Dragon
+|egg_image=Dragon Egg.png
+|egg_name=Dragon Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Dragon Lair
+|mps=$25M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Shardling ===
+{{Detail
+|pet_image=Shardling.png
+|pet_name=Shardling
+|egg_image=Shattered Rift Egg.png
+|egg_name=Shattered Rift Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Rift
+|mps=$450K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Shardsnout ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Shardwing ===
+{{Detail
+|pet_image=Shardwing.png
+|pet_name=Shardwing
+|egg_image=Shattered Rift Egg.png
+|egg_name=Shattered Rift Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Rift
+|mps=$145M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Shark ===
+{{Detail
+|pet_image=Shark.png
+|pet_name=Shark
+|egg_image=Shark Egg.png
+|egg_name=Shark Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Abyss Ocean
+|mps=$15K/s
+|reward=+90k Speed, $1.5m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Sharkodile ===
+{{Detail
+|pet_image=Sharkodile.png
+|pet_name=Sharkodile
+|egg_image=Unstable Egg.png
+|egg_name=Unstable Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=Unstable Egg
+|mps=$350M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Unstable Egg]]
+
+=== Shattered Colossus ===
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+{{Detail|pet_image=1t}}
+

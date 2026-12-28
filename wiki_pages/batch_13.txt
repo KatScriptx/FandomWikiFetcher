@@ -1,0 +1,432 @@
+=== Pure Jellyfish ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Pure Jellyfish.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Pure Jellyfish}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Pure Jellyfish Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Pure Jellyfish Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|secret}}}">{{{rarity|Secret}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|[[Angels & Demons]]}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$225m/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+30m speed, $22.5b}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">3h</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Steal An Egg Wiki]]
+[[Category:Eggs]]
+[[Category:Pets]]
+
+=== Quartzback ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Raccoon ===
+{{Detail
+|pet_image=Raccoon.png
+|pet_name=Raccoon
+|egg_image=Raccoon Egg.png
+|egg_name=Raccoon Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Forest]]
+|mps=$45/s
+|reward=+620 Speed, $4.5k
+|grow_time=50s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Race Bird ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp}}
+
+=== Race Cheetah ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp}}
+
+=== Race Lizard ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Race Lizard|egg_name=Race Lizard Egg|rarity=Mythic|biome=Nitro Event (after 5 race wins)|mps=5M/s|reward=_}}
+
+=== Race Seahorse ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp}}
+
+=== Racing Event ===
+<templatestyles src="Template:DrScrambleEvent/styles.css" />
+[[File:Racing Event.jpg|200px]]
+
+Race event, where you can compete against other players every 30 minutes. Participate in races to earn Trophies, then spend them on rewards from the event shop.
+
+<div class="sae-callout-box">
+<div class="sae-callout-title"></div>
+<p class="sae-callout-body"></p>
+
+<div class="sae-shop-grid">
+
+<div class="sae-shop-card sae-shop-featured">
+<div class="sae-shop-card-icon">[[File:Nitro.webp|link=]]</div>
+<div class="sae-shop-card-name">Mutation</div>
+<div class="sae-shop-card-badge">x1 · 10%</div>
+<div class="sae-shop-card-price">475</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Racing Bat.webp|link=]]</div>
+<div class="sae-shop-card-name">Racing Bat</div>
+<div class="sae-shop-card-badge">1/1 left</div>
+<div class="sae-shop-card-timer"></div>
+<div class="sae-shop-card-price">10,000</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Cash Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Cash Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">275</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Speed Booster.png|link=]]</div>
+<div class="sae-shop-card-name">1.25x Speed</div>
+<div class="sae-shop-card-badge">5m</div>
+<div class="sae-shop-card-price">375</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Treadmill Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Treadmill Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">375</div>
+</div>
+
+</div>
+</div>
+[[Category:Events]]
+
+=== Radcoon ===
+{{Detail
+|pet_image=Radcoon.png
+|pet_name=Radcoon
+|egg_image=Biohazard Egg.png
+|egg_name=Biohazard Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=
+|mps=$2.2M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Biohazard Egg]]
+
+=== RazorFang ===
+{{Detail|pet_image=RazorFang.png|pet_name=RazorFang|egg_image=RazorFang Egg.png|egg_name=RazorFang Egg|rarity_class=secret|rarity=Secret|biome=[[Angels & Demons]]|mps=$350M/s|reward=+90M Speed, $35B|grow_time=3h 15m}}
+[[Category:Pets]]
+
+=== Red Panda ===
+{{Detail
+|pet_image=Red_Panda.png
+|pet_name=Red Panda
+|egg_image=Red Panda Egg.png
+|egg_name=Red Panda Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Cherry Blossom
+|mps=$450K/s
+|reward=+3.4m Speed, $45m
+|grow_time=8m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Redmaw ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Rhinobear ===
+{{Detail
+|pet_image=Rhinobear.png
+|pet_name=Rhinobear
+|egg_image=Unstable Egg.png
+|egg_name=Unstable Egg
+|description=
+|rarity=Eternal
+|rarity_class=eternal
+|biome=Unstable Egg
+|mps=$1B/s
+|reward=$100b
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Unstable Egg]]
+
+=== Rhinotaur ===
+{{Detail
+|pet_image=Rhinotaur.png
+|pet_name=Rhinotaur
+|egg_image=Rhinotaur Egg.png
+|egg_name=Rhinotaur Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=Titan Temple
+|mps=$17.5M/s
+|reward=+3m Speed, $1.7b
+|grow_time=29m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Titan Temple]]
+
+=== Rift Event ===
+__NOTOC__
+<templatestyles src="Template:Callout/styles.css" />
+<templatestyles src="Template:RiftEvent/styles.css" />
+<templatestyles src="Template:DrScrambleEvent/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-event-hero">[[File:RiftEvent.png|link=]]<div class="sae-event-hero-content">
+<div class="sae-event-eyebrow">Steal an Egg</div>
+<div class="sae-event-title">Rift Event</div>
+<div class="sae-event-sub">Strange Rifts are tearing open across the map. Enter one, defeat the Overlord inside, and earn rewards that can't be obtained anywhere else in ''Steal an Egg''.</div>
+<div class="sae-event-chips">
+<span class="sae-event-chip sae-chip-accent">18 new pets</span>
+<span class="sae-event-chip sae-chip-accent">Rift Boss Event</span>
+<span class="sae-event-chip sae-chip-accent">Boss Mastery</span>
+<span class="sae-event-chip sae-chip-currency">New currency</span>
+</div>
+</div></div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Rift Boss Event</div>
+<p class="sae-callout-body">A Rift opens somewhere on the map every '''30 minutes'''. Step inside, defeat the Overlord waiting there, and you'll earn '''Boss Tokens''' to spend in the Boss Shop.</p>
+<div class="sae-callout-tip">'''Boss Shop:''' Tokens buy temporary boosts — Cash multipliers, Speed multipliers, Treadmill boosters — plus a consumable Mutation Shard that has a chance to apply a mutation to an egg already sitting in your pen.</div>
+
+</div><div class="sae-callout-box">
+<div class="sae-callout-title">Boss Shop</div>
+<p class="sae-callout-body"></p>
+
+<div class="sae-shop-grid">
+
+<div class="sae-shop-card sae-shop-featured">
+<div class="sae-shop-card-icon">[[File:Fractured.png|link=]]</div>
+<div class="sae-shop-card-name"> Mutation</div>
+<div class="sae-shop-card-badge">10%</div>
+<div class="sae-shop-card-price"> 400</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Cash Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Cash Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">175</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Speed Booster.png|link=]]</div>
+<div class="sae-shop-card-name">1.25x Speed</div>
+<div class="sae-shop-card-badge">5m</div>
+<div class="sae-shop-card-price">225</div>
+</div>
+
+<div class="sae-shop-card">
+<div class="sae-shop-card-icon">[[File:Treadmill Booster.png|link=]]</div>
+<div class="sae-shop-card-name">2x Treadmill Booster</div>
+<div class="sae-shop-card-badge">10m</div>
+<div class="sae-shop-card-price">200</div>
+</div>
+
+</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Boss Mastery</div>
+<p class="sae-callout-body">Every Overlord you defeat also earns '''Boss Mastery Points'''. Progressing through the Mastery track unlocks increasingly valuable rewards, including eggs pre-loaded with the Fractured mutation.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Rift Sacrifices</div>
+<p class="sae-callout-body">A separate Rift sits permanently in the lobby. It asks for '''3 random pets''' — hand them over, and it grants '''1 exclusive Rift Egg''' in return.</p>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">The Permanent Rift</div>
+<p class="sae-callout-body">Separate from the timed boss encounters, a permanent Rift banner rotates through three egg pools. Each pool draws its pets from a specific set of biomes rather than being tied to a single zone:</p>
+
+{| class="sae-table sortable" style="text-align:center; width:100%;"
+!Banner
+!Draws From
+|-
+|Riftborn
+|[[Jungle]], [[Snow]], [[Volcano]], and [[Abyss Ocean]] eggs
+|-
+|Riftbeasts
+|[[Volcano]], [[Abyss Ocean]], [[Prehistoric]], and [[Cosmic]] eggs
+|-
+|Shattered Rift
+|[[Prehistoric]], [[Cosmic]], [[Cherry Blossom]], and [[Titan Temple]] eggs
+|}
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Pet Requirements</div>
+<p class="sae-callout-body">The Rift Sacrifice asks for pets tied to whichever banner is currently active. Each pool is split into three difficulty tiers based on how demanding the pets are to obtain:</p>
+
+<div class="sae-callout-tip">
+'''Riftborn'''<br>
+Easy: [[Chimpanzee]], [[Penguin]], [[Lava Gecko]], [[Lava Frog]], [[Parrotfish]], [[Swordfish]]<br>
+Medium: [[Toucan]], [[Crocodile]], [[Gorilla]], [[Orangutini Ananassini]], [[Walrus]], [[Polar Bear]], [[Sabertooth Tiger]], [[Mammoth]], [[Flaming Bull]], [[Lava Iguana]], [[Chillin Chilli]], [[Shark]], [[Orca]]<br>
+Hard: [[Spider]], [[Tiger]], [[King Mammoth]], [[Whale Shark]], [[Beluga Whale]]
+</div>
+
+<div class="sae-callout-tip">
+'''Riftbeasts'''<br>
+Easy: [[Lava Gecko]], [[Lava Frog]], [[Parrotfish]], [[Swordfish]], [[Dodo]], [[Pterodactyl]], [[Centapede]], [[Cosmic Gecko]]<br>
+Medium: [[Flaming Bull]], [[Lava Iguana]], [[Chillin Chilli]], [[Shark]], [[Orca]], [[Ankylosaurus]], [[Cosmic Gorilla]]<br>
+Hard: [[Whale Shark]], [[Beluga Whale]], [[Triceratops]], [[Bronto]], [[La Vacca Saturno Saturnita]]
+</div>
+
+<div class="sae-callout-tip">
+'''Shattered Rift'''<br>
+Easy: [[Dodo]], [[Pterodactyl]], [[Centapede]], [[Cosmic Gecko]], [[Crane]], [[Salamander]], [[Spideron]], [[Crustacia]]<br>
+Medium: [[Ankylosaurus]], [[Cosmic Gorilla]], [[Red Panda]], [[Snowy Owl]], [[Bladehide]], [[Mantaris]]<br>
+Hard: [[Triceratops]], [[Bronto]], [[La Vacca Saturno Saturnita]], [[Koi]], [[Rhinotaur]]
+</div>
+</div>
+
+<div class="sae-callout-tip">'''Rotation:''' The active banner cycles roughly every '''3 hours'''. Which pool is live determines which pets can currently drop from the permanent Rift.</div>
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Rift Pets</div>
+<p class="sae-callout-body">All pets currently obtainable through the Rift event, from every banner and boss reward combined.</p>
+
+{{PetGallery|biome=Rift}}
+
+</div>
+
+<div class="sae-callout-box">
+<div class="sae-callout-title">Frequently Asked Questions</div>
+
+<p class="sae-callout-body">'''Does applying a Mutation Shard work on eggs that are still growing?'''<br>
+Yes — it works on both growing and fully grown eggs sitting in your pen, but there is only a 10% chance of it working.</p>
+
+<p class="sae-callout-body">'''Does pity reset when I leave or when the banner rotates?'''<br>
+No — pity carries over regardless of leaving the game or the banner changing.</p>
+
+<p class="sae-callout-body">'''How do I actually use the Mutation Shard consumable?'''<br>
+Walk up to an egg in your pen and interact with it — the shard has a '''10% chance''' to apply the mutation to that egg.</p>
+
+<p class="sae-callout-body">'''What do I do once the boss faints mid-fight?'''<br>
+The Overlord periodically faints during the encounter — when it does, hit its hand with the bat as it takes 100 damage with each hit.</p>
+
+<div class="sae-callout-tip">'''Tip:''' You'll receive a batch of Boss Shards each time you complete a Rift fight — save them up and spend them on whichever Boss Shop boost fits your current progression best, rather than spending them the moment you get them.</div>
+</div>
+
+[[Category:Events]]
+[[Category:Game Mechanics]]
+
+=== Rift Eye ===
+{{Detail
+|pet_image=Rift_Eye.png
+|pet_name=Rift Eye
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Eggs
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=Rift
+|mps=$11K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Riftwing ===
+{{Detail
+|pet_image=Riftwing.png
+|pet_name=Riftwing
+|egg_image=Riftbeasts Egg.png
+|egg_name=Riftbeasts Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=Rift
+|mps=$220K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Rimeback ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Ring Guard ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Ringlord ===
+
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png}}
+

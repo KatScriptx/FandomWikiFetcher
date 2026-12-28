@@ -1,0 +1,305 @@
+=== Executive Raccoon ===
+{{Detail|pet_name={{PAGENAME}}|pet_image={{PAGENAME}}.webp|egg_image=|egg_name=No egg|description=Acquired from black market admin abuse|rarity_class=legendary|rarity=Legendary|mps=$3.5M/s}}
+[[Category:Pets]]
+
+=== Experiment 001 ===
+{{Detail
+|pet_image=Experiment -001.png
+|pet_name=Experiment #001
+|egg_image=Experiment -001 Egg.png
+|egg_name=Experiment #001 Egg
+|description=This is an event-limited egg
+|rarity=Secret
+|rarity_class=secret
+|biome=
+|mps=$285M/s
+|reward=
+|grow_time=3h 30m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Scramble]]
+
+=== Eye Bat 021 ===
+{{Detail
+|pet_image=Eye Bat.png
+|pet_name=Eye Bat #021
+|egg_image=Eye Bat Egg.png
+|egg_name=Eye Bat #021 Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=
+|mps=$115K/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Eyeball Crab ===
+{{Detail
+|pet_image=Eyeball Crab.png
+|pet_name=Eyeball Crab
+|egg_image=Experimental Egg.png
+|egg_name=Experimental Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=
+|mps=$825M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Experimental Egg]]
+
+=== Fennec ===
+{{Detail
+|pet_image=Fennec.png
+|pet_name=Fennec
+|egg_image=Fennec Egg.png
+|egg_name=Fennec Egg
+|description=
+|rarity=Uncommon
+|rarity_class=uncommon
+|biome=[[Desert]]
+|mps=$18/s
+|reward=+8.1k Speed, $1.8k
+|grow_time=30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Desert]]
+
+=== Flame Sprite ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Flame Sprite.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Flame Sprite}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Flame Sprite Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Flame Sprite Egg}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|legendary}}}">{{{rarity|Legendary}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|[[Angels & Demons]]}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$225k/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+3m speed, $22.5m}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">{{{grow_time|5m}}}</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Pets]]
+
+=== Flaming Bull ===
+{{Detail
+|pet_image=Flaming_Bull.png
+|pet_name=Flaming Bull
+|egg_image=Flaming Bull Egg.png
+|egg_name=Flaming Bull Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Volcano]]
+|mps=$9.5K/s
+|reward=+30k Speed, $950k
+|grow_time=3m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Flarefish ===
+{{Detail|pet_image={{PAGENAME}}.webp}}
+[[Category:Pets]]
+
+=== Flurry Hare ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=Tundra|rarity=Legendary|rarity_class=Legendary|mps=700k/s}}
+[[Category:Pets]]
+
+=== Forest ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<div class="sae-zone-page">
+<div class="sae-zone-hero">[[File:Forest.png|link=]]<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Forest</div>
+<div class="sae-zone-sub">'''Forest''' is the starting biome of ''Steal an Egg''. Players begin their progression here and can collect their first Eggs without needing a Speed requirement.</div>
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">No Speed Required</span>
+</div>
+</div></div>
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Forest Guardian</div>
+<div class="sae-zone-guardian-panel"><div class="sae-zone-guardian-frame">[[File:ForestGuardian.png|link=]]</div></div>
+</div>
+<div class="sae-zone-section" id="pets">
+<div class="sae-zone-sec-head"><span class="sae-zone-sec-num">01</span><h2>All Forest Pets</h2></div>
+<p class="sae-zone-sec-desc">Chicken, and these are all of the pets that you can hatch from this region.</p>
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+<div class="sae-items-grid">
+<div class="sae-items-card sae-items-rarity-common" data-name="Chicken" data-rarity="Common" data-mps="$1/s" data-rewards="+420 Speed, $100">[[Chicken| ]][[File:Chicken.png|link=]]<div class="sae-items-name">Chicken</div></div>
+<div class="sae-items-card sae-items-rarity-common" data-name="Dog" data-rarity="Common" data-mps="$2/s" data-rewards="+480 Speed, $200">[[Dog| ]][[File:Dog.png|link=]]<div class="sae-items-name">Dog</div></div>
+<div class="sae-items-card sae-items-rarity-uncommon" data-name="Bird" data-rarity="Uncommon" data-mps="$8/s" data-rewards="+500 Speed, $800">[[Bird| ]][[File:Bird.png|link=]]<div class="sae-items-name">Bird</div></div>
+<div class="sae-items-card sae-items-rarity-rare" data-name="Burrowing Owl" data-rarity="Rare" data-mps="$35/s" data-rewards="+560 Speed, $3.5K">[[Burrowing Owl| ]][[File:Burrowing Owl.png|link=]]<div class="sae-items-name">Burrowing Owl</div></div>
+<div class="sae-items-card sae-items-rarity-rare" data-name="Raccoon" data-rarity="Rare" data-mps="$45/s" data-rewards="+620 Speed, $4.5K">[[Raccoon| ]][[File:Raccoon.png|link=]]<div class="sae-items-name">Raccoon</div></div>
+<div class="sae-items-card sae-items-rarity-epic" data-name="Bear" data-rarity="Epic" data-mps="$240/s" data-rewards="+820 Speed, $24K">[[Bear| ]][[File:Bear.png|link=]]<div class="sae-items-name">Bear</div></div>
+<div class="sae-items-card sae-items-rarity-epic" data-name="Fox" data-rarity="Epic" data-mps="$180/s" data-rewards="+720 Speed, $18K">[[Fox| ]][[File:Fox.png|link=]]<div class="sae-items-name">Fox</div></div>
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Brr Brr Patapim" data-rarity="Legendary" data-mps="$1.8K/s" data-rewards="+1K Speed, $180K">[[Brr Brr Patapim| ]][[File:Brr_Brr_Patapim.png|link=]]<div class="sae-items-name">Brr Brr Patapim</div></div>
+</div>
+</div>
+</div>
+</div>
+[[Category:Biomes]]
+
+=== Fox ===
+{{Detail
+|pet_image=Fox.png
+|pet_name=Fox
+|egg_image=Fox Egg.png
+|egg_name=Fox Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Forest]]
+|mps=$180/s
+|reward=+720 Speed, $18k
+|grow_time=1m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Forest]]
+
+=== Frog ===
+{{Detail
+|pet_image=Frog.png
+|pet_name=Frog
+|egg_image=Frog Egg.png
+|egg_name=Frog Egg
+|description=
+|rarity=Common
+|rarity_class=common
+|biome=[[Lake]]
+|mps=$3/s
+|reward=+2k Speed, $300
+|grow_time=15s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Frogfly ===
+{{Detail
+|pet_image=Frogfly.png
+|pet_name=Frogfly
+|egg_image=Unstable Egg.png
+|egg_name=Unstable Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=
+|mps=$1.25M/s
+|reward=
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Unstable Egg]]
+
+=== Froggo ===
+{{Detail
+|pet_image=Froggo.png
+|pet_name=Froggo
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$50K/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== Frost Finch ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Frostbite ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|mps=5 B/s}}
+[[Category:Pets]]
+
+=== Frostbite Wyvern ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Frostheart Colossus ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|description=Acquired from frozen awakening admin abuse}}
+[[Category:Pets]]
+
+=== Frostwing Owl ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_name={{PAGENAME}} Egg|biome=[[Tundra]]|rarity=Mythic|mps=$2.5M/s}}
+[[Category:Pets]]
+
+=== Gargoyle ===
+{{Detail|pet_image={{PAGENAME}}.png|pet_name={{PAGENAME}}|egg_image={{PAGENAME}} Egg.png|egg_name={{PAGENAME}}|rarity=Secret|biome=[[Angels & Demons]]|mps=225M/s|reward=22.5B, 30M Speed|grow_time=3 hours}}
+[[Category:Pets]]
+

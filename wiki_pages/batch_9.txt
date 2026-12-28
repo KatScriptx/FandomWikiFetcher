@@ -1,0 +1,352 @@
+=== Kitsune ===
+{{Detail
+|pet_image=Kitsune
+|pet_name=Kitsune
+|egg_image=Kitsune
+|egg_name=Kitsune egg
+|description=The Kitsune pet is a divine pet that spawns in the Cherry Blossom. For being able to steal it you need 2.5 billion speed or more. The Kitsune is the oddest from this zone. The egg form is like the one tiger one with the exception that this egg has like a face of a Kitsune in his front part. The Kitsune pet is a pet who gives 1.8 bill/sec being the 2nd worst divine after the unicorn from cosmic zone.
+|rarity=Divine
+|rarity_class=Divine
+|biome=Cherry Blossom
+|mps=$1.8B/s
+|reward=+6.5m Speed, $180b 
+|grow_time=12h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Koi ===
+{{Detail
+|pet_image=Koi.png
+|pet_name=Koi
+|egg_image=Koi Egg.png
+|egg_name=Koi Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Cherry Blossom]]
+|mps=$12M/s
+|reward=+4.2m Speed, $1.2b
+|grow_time=25m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cherry Blossom]]
+
+=== Kraken ===
+{{Detail
+|pet_image=Kraken.png
+|pet_name=Kraken
+|egg_image=Kraken Egg.png
+|egg_name=Kraken Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|biome=[[Abyss Ocean]]
+|mps=$15M/s
+|reward=+144k Speed, $1.5b
+|grow_time=2h 15m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Abyss Ocean]]
+
+=== Krakenoid ===
+{{Detail
+|pet_image=Krakenoid.png
+|pet_name=Krakenoid
+|egg_image=Monster Egg.png
+|egg_name=Monster Egg
+|description=
+|rarity=
+|rarity_class=
+|biome=
+|mps=$500M/s
+|grow_time=
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Event]]
+
+=== La Vacca Saturno Saturnita ===
+{{Detail
+|pet_image=La_Vacca_Saturno_Saturnita.png
+|pet_name=La Vacca Saturno Saturnita
+|egg_image=La Vacca Saturno Saturnita Egg.png
+|egg_name=La Vacca Saturno Saturnita Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Cosmic]]
+|mps=$2.2M/s
+|grow_time=13m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Cosmic]]
+
+=== Lab Rat ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]
+
+=== Lake ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Lake.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Lake</div>
+<div class="sae-zone-sub">'''Lake''' is the second biome and the first biome requiring Speed to enter.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">900 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Lake Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:LakeGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Lake Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-common" data-name="Frog" data-rarity="Common" data-mps="$3/s" data-rewards="+2K Speed, $300">[[Frog| ]][[File:Frog.png|link=]]<div class="sae-items-name">Frog</div></div>
+
+<div class="sae-items-card sae-items-rarity-common" data-name="Duckling" data-rarity="Common" data-mps="$4/s" data-rewards="+2.2K Speed, $400">[[Duckling| ]][[File:Duckling.png|link=]]<div class="sae-items-name">Duckling</div></div>
+
+<div class="sae-items-card sae-items-rarity-uncommon" data-name="Catfish" data-rarity="Uncommon" data-mps="$12/s" data-rewards="+2.5K Speed, $1.2K">[[Catfish| ]][[File:Catfish.png|link=]]<div class="sae-items-name">Catfish</div></div>
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Turtle" data-rarity="Rare" data-mps="$60/s" data-rewards="+2.7K Speed, $6K">[[Turtle| ]][[File:Turtle.png|link=]]<div class="sae-items-name">Turtle</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Trulimero Trulicina" data-rarity="Epic" data-mps="$260/s" data-rewards="+3K Speed, $26K">[[Trulimero Trulicina| ]][[File:Trulimero Trulicina.png|link=]]<div class="sae-items-name">Trulimero Trulicina</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Swan" data-rarity="Epic" data-mps="$320/s" data-rewards="+3.5K Speed, $32K">[[Swan| ]][[File:Swan.png|link=]]<div class="sae-items-name">Swan</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Axolotl" data-rarity="Legendary" data-mps="$2.8K/s" data-rewards="+4K Speed, $280K">[[Axolotl| ]][[File:Axolotl.png|link=]]<div class="sae-items-name">Axolotl</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Leviathan" data-rarity="Cosmic" data-mps="$220K/s" data-rewards="+5K Speed, $22M">[[Leviathan| ]][[File:Leviathan.png|link=]]<div class="sae-items-name">Leviathan</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== Lava Dragon ===
+{{Detail
+|pet_image=Lava_Dragon.png
+|pet_name=Lava Dragon
+|egg_image=Lava Dragon Egg.png
+|egg_name=Lava Dragon Egg
+|description=The Lava Dragon is a Eternal Rarity pet with a Reddish-Maroon Colour and with wings
+|rarity=Eternal
+|rarity_class=eternal
+|biome=[[Volcano]]
+|mps=$100M/s
+|reward=+60k Speed, $10b
+|grow_time=5h
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Lava Frog ===
+{{Detail
+|pet_image=Lava_Frog.png
+|pet_name=Lava Frog
+|egg_image=Lava Frog Egg.png
+|egg_name=Lava Frog Egg
+|description=
+|rarity=Epic
+|rarity_class=epic
+|biome=[[Volcano]]
+|mps=$850/s
+|reward=+27k Speed, $85k
+|grow_time=1m 30s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Lava Gecko ===
+{{Detail
+|pet_image=Lava_Gecko.png
+|pet_name=Lava Gecko
+|egg_image=Lava Gecko Egg.png
+|egg_name=Lava Gecko Egg
+|description=
+|rarity=Rare
+|rarity_class=rare
+|biome=[[Volcano]]
+|mps=$180/s
+|reward=+24k Speed, $18k
+|grow_time=1m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Lava Iguana ===
+{{Detail
+|pet_image=Lava_Iguana.png
+|pet_name=Lava Iguana
+|egg_image=Lava Iguana Egg.png
+|egg_name=Lava Iguana Egg
+|description=
+|rarity=Legendary
+|rarity_class=legendary
+|biome=[[Volcano]]
+|mps=$11K/s
+|reward=+36k Speed, $1.1m
+|grow_time=4m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Volcano]]
+
+=== Leopardess ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=Royal Egg}}
+[[Category:Pets]]
+
+=== Leviathan ===
+{{Detail
+|pet_image=Leviathan.png
+|pet_name=Leviathan
+|egg_image=Leviathan Egg.png
+|egg_name=Leviathan Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Lake]]
+|mps=$220K/s
+|reward=+5k Speed, $22m
+|grow_time=25m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Lake]]
+
+=== Light Dove ===
+<templatestyles src="Template:Detail/styles.css" />
+<div class="sae-detail-card">
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{pet_image|Light Dove.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{pet_name|Light Dove}}}</div>
+</div>
+
+<div class="sae-detail-divider"></div>
+
+<div class="sae-detail-header">
+<div class="sae-detail-icon">[[File:{{{egg_image|Light Dove Egg.png}}}|link=]]</div>
+<div class="sae-detail-title">{{{egg_name|Light Dove}}}</div>
+</div>
+
+<div class="sae-detail-section-header">Description</div>
+<div class="sae-detail-desc-text">{{{description|}}}</div>
+
+<div class="sae-detail-section-header">Stats</div>
+<div class="sae-detail-grid">
+
+<div>
+<div class="sae-detail-field-label">Rarity</div>
+<div class="sae-detail-field-value"><span class="sae-detail-rarity sae-text-{{{rarity_class|legendary}}}">{{{rarity|Legendary}}}</span></div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Biome</div>
+<div class="sae-detail-field-value">{{{biome|[[Angels & Demons]]}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">MPS</div>
+<div class="sae-detail-field-value">{{{mps|$225k/s}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Reward</div>
+<div class="sae-detail-field-value">{{{reward|+3m speed, $22.5m}}}</div>
+</div>
+
+<div>
+<div class="sae-detail-field-label">Grow Time</div>
+<div class="sae-detail-field-value">{{{grow_time|5m}}}</div>
+</div>
+
+</div>
+
+</div>
+[[Category:Pets]]
+
+=== Luminous Abyss Shark ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Luminous Cthulhu ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+
+The Luminous Cthulhu is a '''Divine-rarity pet''' that can appear in its Luminous form only via a '''Luminous Re-roll''' when hatching a Luminous Egg 
+
+. The game mechanics work as follows:
+
+* A '''Luminous Egg''' has 6 base pets and 6 matching Luminous Re-roll forms.
+* Each time you hatch a Luminous Egg, there is a '''1% chance''' that the pet you receive transforms into its Luminous variant instead of the regular form.
+* The 1% applies individually to the pet you hatch; there is no separate slot for Luminous Cthulhu, meaning multiple attempts are usually required to obtain it
+* This pet is one of the rarest pet in the game
+[[Category:Pets]]
+
+=== Luminous Electric Eel ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+
+=== Luminous Reroll Egg ===
+
+
+=== Luminous Spike ===
+
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.png}}
+
+=== Luminous Spirit Manta ===
+{{Detail|pet_image={{PAGENAME}}.png}}
+[[Category:Pets]]
+

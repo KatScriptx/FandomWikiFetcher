@@ -1,0 +1,417 @@
+=== 67 ===
+{{Detail|pet_image=67.png|pet_name={{PAGENAME}}|egg_image=|egg_name=No egg|description=Acquired from [[Dr. Scramble Event]] admin abuse}}
+[[Category:Pets]]
+
+=== Abomination Kong ===
+iron divine
+
+=== Abyss Ocean ===
+__NOTOC__
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Abyss Ocean.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Abyss Ocean</div>
+<div class="sae-zone-sub">'''Abyss Ocean''' is an underwater/ocean-themed biome.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">8 Pets</span>
+<span class="sae-zone-chip">2,500,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Abyss Ocean Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:AbyssOceanGuardian.png|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>All Abyss Ocean Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-rare" data-name="Parrotfish" data-rarity="Rare" data-mps="$220/s" data-rewards="+7.2K Speed, $22K">[[Parrotfish| ]][[File:Parrotfish.png|link=]]<div class="sae-items-name">Parrotfish</div></div>
+
+<div class="sae-items-card sae-items-rarity-epic" data-name="Swordfish" data-rarity="Epic" data-mps="$1.1K/s" data-rewards="+8.1K Speed, $110K">[[Swordfish| ]][[File:Swordfish.png|link=]]<div class="sae-items-name">Swordfish</div></div>
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Shark" data-rarity="Legendary" data-mps="$15K/s" data-rewards="+9.0K Speed, $1.5M">[[Shark| ]][[File:Shark.png|link=]]<div class="sae-items-name">Shark</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Orca" data-rarity="Mythic" data-mps="$80K/s" data-rewards="+9.9K Speed, $8M">[[Orca| ]][[File:Orca.png|link=]]<div class="sae-items-name">Orca</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Whale Shark" data-rarity="Cosmic" data-mps="$700K/s" data-rewards="+10.8K Speed, $70M">[[Whale Shark| ]][[File:Whale Shark.png|link=]]<div class="sae-items-name">Whale Shark</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Beluga Whale" data-rarity="Cosmic" data-mps="$850K/s" data-rewards="+12.6K Speed, $85M">[[Beluga Whale| ]][[File:Beluga Whale.png|link=]]<div class="sae-items-name">Beluga Whale</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Kraken" data-rarity="Secret" data-mps="$15M/s" data-rewards="+14.4K Speed, $1.5B">[[Kraken| ]][[File:Kraken.png|link=]]<div class="sae-items-name">Kraken</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="El Maja" data-rarity="Eternal" data-mps="$130M/s" data-rewards="+18K Speed, $13B">[[El Maja| ]][[File:El Maja.png|link=]]<div class="sae-items-name">El Maja</div></div>
+
+</div>
+</div>
+</div>
+</div>
+
+[[Category:Biomes]]
+
+=== Abyss Overlord ===
+{{Detail
+|pet_image=Abyss_Overlord.png
+|pet_name=Abyss Overlord
+|egg_image=Riftborn Egg.png
+|egg_name=Riftborn Egg
+|description=
+|rarity=Secret
+|rarity_class=secret
+|mps=$1.25M/s
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Rift]]
+
+=== Abyss Shark ===
+{{Detail|pet_image=Abyss Shark.png}}
+[[Category:Pets]]
+
+=== Abyssjaw ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name=Abyssjaw|egg_name=Abyssjaw Egg (though it shows a Chicken Egg, it's a placeholder)|rarity_class=eternal|rarity=Eternal|biome=Alien Planet|mps=$5B/s|reward=+450M Speed, $500B}}
+[[Category:Pets]]
+
+=== Acid Raptor ===
+{{Detail|pet_image={{PAGENAME}}.webp}}[[Category:Pets]]
+
+=== Acornelius ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=|description=Acquired from [[Thanksgiving]] admin abuse}}
+[[Category:Pets]]
+
+=== Aetheron ===
+{{Detail
+|pet_image=
+|pet_name=Aetheron
+|egg_image=Aetheron Egg.png
+|egg_name=Aetheron Egg
+|description=The Aetheron is a high-tier Divine egg and pet in the Roblox game Steal an Egg, introduced during the Angels & Demons update. It is obtained by fusing an archangel with a word burner in the fusing zone of Angels & Demons zone, its recommended to fuse a good archangel or world burner because you can only fuse this once per account.
+|rarity=Divine
+|rarity_class=divine
+|biome=[[Angels & Demons]]
+|mps=6.9B/s
+|reward=Bvcx
+|grow_time= 18 hour 
+}}
+
+[[Category:Pets]]
+[[Category:Angels & Demons]]
+
+=== Alien Planet ===
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:Alien.jpg]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">{{PAGENAME}}</div>
+<div class="sae-zone-sub">'''{{PAGENAME}}''' is a biome that transforms randomly shifting between Alien Planet which is the regular theme, then shifting to Flooded Alien Planet.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">15 pets</span>
+<span class="sae-zone-chip">150,000,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian">
+<div class="sae-zone-guardian-header">Alien Planet Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:Obsidian Rex.webp|link=]]</div>
+</div>
+</div>
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span> 
+<h2>Alien Planet Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+</div><div class="sae-items-grid"><div class="sae-items-card sae-items-rarity-legendary" data-name="Bloomfin" data-rarity="Legendary" data-mps="$550K/s" data-rewards="Unconfirmed">[[Bloomfin| ]][[File:Bloomfin.webp|link=]]<div class="sae-items-name">Bloomfin</div></div>
+
+</div><div class="sae-items-grid"><div class="sae-items-card sae-items-rarity-mythic" data-name="Vexlet" data-rarity="Mythic" data-mps="$95K/s" data-rewards="Unconfirmed">[[Vexlet| ]][[File:Vexlet.webp|link=]]2M/s<div class="sae-items-name">Vexlet</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-mythic" data-name="Bloomspire" data-rarity="Mythic" data-mps="$11M/s" data-rewards="Unconfirmed">[[Bloomspire| ]][[File:Bloomspire.webp|link=]]4M/s<div class="sae-items-name">Bloomspire</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Glacigon" data-rarity="Cosmic" data-mps="$17.5M/s" data-rewards="Unconfirmed">[[Glacigon| ]][[File:Glacigon.webp|link=]]50M/s<div class="sae-items-name">Glacigon</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Redmaw" data-rarity="Cosmic" data-mps="$215M/s" data-rewards="Unconfirmed">[[Redmaw| ]][[File:Redmaw.webp|link=]]140M/s<div class="sae-items-name">Redmaw</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-secret" data-name="Aurora Stag" data-rarity="Secret" data-mps="$215M/s" data-rewards="Unconfirmed">[[Aurora Stag| ]][[File:Aurora Stag.webp|link=]]1.2B/s<div class="sae-items-name">Aurora Stag</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Viridian Prowler" data-rarity="Eternal" data-mps="$880M/s" data-rewards="Unconfirmed">[[Viridian Prowler| ]][[File:Viridian Prowler.webp|link=]]3B/s<div class="sae-items-name">Viridian Prowler</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Obsidian Rex" data-rarity="Divine" data-mps="$3B/s" data-rewards="Unconfirmed">[[Obsidian Rex| ]][[File:Obsidian Rex.webp|link=]]12.5B/s<div class="sae-items-name">Obsidian Rex</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="Tidal Surge">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">02</span>
+<h2>Tidal Surge Pets</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+</div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Jellynova" data-rarity="Cosmic" data-mps="$100M/s" data-rewards="Unconfirmed">[[Jellynova| ]] [[File:Jellynova.webp]]</div>100M/s<div class="sae-items-name">Jellynova</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-cosmic" data-name="Flarefish" data-rarity="Cosmic" data-mps="$300M/s" data-rewards="Unconfirmed">[[Flarefish| ]][[File:Flarefish.webp]]</div>300M/s<div class="sae-items-name">Flarefish</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-secret" data-name="Tideler" data-rarity="Secret" data-mps="$215M/s" data-rewards="Unconfirmed">[[Tideler| ]][[File:Tideler.webp]]</div>2.8B/s<div class="sae-items-name">Tideler</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-eternal" data-name="Abyssjaw" data-rarity="Eternal" data-mps="$5B/s" data-rewards="Unconfirmed">[[Abyssjaw| ]][[File:Abyssjaw.webp]]</div>5B/s<div class="sae-items-name">Abyssjaw</div></div>
+
+</div><div class="sae-items-card sae-items-rarity-divine" data-name="Prismare" data-rarity="Divine" data-mps="$20B/s" data-rewards="Unconfirmed">[[Prismare| ]][[File:Prismare.webp]]</div>20B/s<div class="sae-items-name">Prismare</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="Cosmic Eclipse">
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">03</span>
+<h2>Cosmic Eclipse</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Nebuloth Kraken" data-rarity="Divine" data-mps="$8.5B/s" data-rewards="Unconfirmed">[[File:Nebuloth Kraken.webp]]<div class="sae-items-name">Nebuloth Kraken</div>8.5B/s
+</div>
+
+<div class="sae-zone-section" id="Fusion">
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">04</span>
+
+=== Fusion ===
+</div>Fuse [[Obsidian Rex]] and [[Nebuloth Kraken]]
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Xenorath" data-rarity="Divine" data-mps="$25B/s" data-rewards="Unconfirmed">[[File:Xenorath.webp|link=]]<div class="sae-items-name">Xenorath</div>25B/s
+</div>
+[[Category:Biomes]]
+
+=== Amber Minotaur ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=Crystal Egg.webp|egg_name=Crystal Egg}}
+[[Category:Pets]]
+
+=== Amethyst Runebear ===
+[[Category:Pets]]
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}|egg_image=|egg_name=No egg|rarity_class=Secret|rarity=Secret|description=Acquired from [[Enchanted Forest]] admin abuse}}
+
+=== Ancient Aurora Dragon ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Angels & Demons ===
+<templatestyles src="Template:Area/styles.css" />
+<templatestyles src="Template:PetGallery/styles.css" />
+<templatestyles src="Template:Callout/styles.css" />
+
+<div class="sae-zone-page">
+
+<div class="sae-zone-hero">[[File:AngelsDemons.png|link=]]
+<div class="sae-zone-hero-content">
+<div class="sae-zone-eyebrow">Steal an Egg</div>
+<div class="sae-zone-title">Angels & Demons</div>
+<div class="sae-zone-sub">'''Angels & Demons''' is a biome that transforms every night, shifting between an '''Angel''' theme or a '''Demon''' theme, each with its own set of 8 pets to steal. There is also a rare chance for a secret Merged form to appear, combining both sides with extra luck while active.</div>
+
+<div class="sae-zone-chips">
+<span class="sae-zone-chip sae-chip-accent">18 Pets</span>
+<span class="sae-zone-chip">20,000,000,000 Speed Required</span>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-guardian sae-zone-guardian-dual">
+<div class="sae-zone-guardian-half">
+<div class="sae-zone-guardian-header">Angel Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:AngelGuardian.png|link=]]</div>
+</div>
+</div>
+<div class="sae-zone-guardian-half">
+<div class="sae-zone-guardian-header">Demon Guardian</div>
+<div class="sae-zone-guardian-panel">
+<div class="sae-zone-guardian-frame">[[File:DemonGuardian.png|link=]]</div>
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">01</span>
+<h2>Light Animals</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Light Dove" data-rarity="Legendary" data-mps="$225K/s" data-rewards="Unconfirmed">[[Light Dove| ]][[File:Light Dove.png|link=]]<div class="sae-items-name">Light Dove</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Winged Lamb" data-rarity="Mythic" data-mps="$1.25M/s" data-rewards="Unconfirmed">[[Winged Lamb| ]][[File:Winged Lamb.png|link=]]<div class="sae-items-name">Winged Lamb</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Sacred Moth" data-rarity="Cosmic" data-mps="$16M/s" data-rewards="Unconfirmed">[[Sacred Moth| ]][[File:Sacred Moth.png|link=]]<div class="sae-items-name">Sacred Moth</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Holy Peacock" data-rarity="Cosmic" data-mps="$25M/s" data-rewards="Unconfirmed">[[Holy Peacock| ]][[File:Holy Peacock.png|link=]]<div class="sae-items-name">Holy Peacock</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Pure Jellyfish" data-rarity="Secret" data-mps="$225M/s" data-rewards="Unconfirmed">[[Pure Jellyfish| ]][[File:Pure Jellyfish.png|link=]]<div class="sae-items-name">Pure Jellyfish</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Centaur" data-rarity="Secret" data-mps="$350M/s" data-rewards="Unconfirmed">[[Centaur| ]][[File:Centaur.png|link=]]<div class="sae-items-name">Centaur</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Pegasus" data-rarity="Eternal" data-mps="$1.3B/s" data-rewards="Unconfirmed">[[Pegasus| ]][[File:Pegasus.png|link=]]<div class="sae-items-name">Pegasus</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="ArchAngel" data-rarity="Divine" data-mps="$5B/s" data-rewards="Unconfirmed">[[ArchAngel| ]][[File:ArchAngel.png|link=]]<div class="sae-items-name">ArchAngel</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="pets-dark">
+
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">02</span>
+<h2>Darkness Animals</h2>
+</div>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-legendary" data-name="Flame Sprite" data-rarity="Legendary" data-mps="$225K/s" data-rewards="Unconfirmed">[[Flame Sprite| ]][[File:Flame Sprite.png|link=]]<div class="sae-items-name">Flame Sprite</div></div>
+
+<div class="sae-items-card sae-items-rarity-mythic" data-name="Toro" data-rarity="Mythic" data-mps="$1.25M/s" data-rewards="Unconfirmed">[[Toro| ]][[File:Toro.png|link=]]<div class="sae-items-name">Toro</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Imp" data-rarity="Cosmic" data-mps="$16M/s" data-rewards="Unconfirmed">[[Imp| ]][[File:Imp.png|link=]]<div class="sae-items-name">Imp</div></div>
+
+<div class="sae-items-card sae-items-rarity-cosmic" data-name="Demon Hound" data-rarity="Cosmic" data-mps="$25M/s" data-rewards="Unconfirmed">[[Demon Hound| ]][[File:Demon Hound.png|link=]]<div class="sae-items-name">Demon Hound</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="Gargoyle" data-rarity="Secret" data-mps="$225M/s" data-rewards="Unconfirmed">[[Gargoyle| ]][[File:Gargoyle.png|link=]]<div class="sae-items-name">Gargoyle</div></div>
+
+<div class="sae-items-card sae-items-rarity-secret" data-name="RazorFang" data-rarity="Secret" data-mps="$350M/s" data-rewards="Unconfirmed">[[RazorFang| ]][[File:RazorFang.png|link=]]<div class="sae-items-name">RazorFang</div></div>
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Skeleton Horse" data-rarity="Eternal" data-mps="$1.3B/s" data-rewards="Unconfirmed">[[Skeleton Horse| ]][[File:Skeleton Horse.png|link=]]<div class="sae-items-name">Skeleton Horse</div></div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="World Burner" data-rarity="Divine" data-mps="$5B/s" data-rewards="Unconfirmed">[[World Burner| ]][[File:World Burner.png|link=]]<div class="sae-items-name">World Burner</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="sae-zone-section" id="shrine">
+<div class="sae-zone-sec-head">
+<span class="sae-zone-sec-num">03</span>
+<h2>Secret Shrine</h2>
+</div>
+<p>The Demons have been whispering about a secret shrine hidden somewhere in the biome. Find it and discover what secrets it holds.</p>
+<p>The Shrine allows two fusion pets to be crafted by combining one Light pet with its Darkness counterpart of the same rarity:</p>
+
+<div class="sae-item-grid">
+<templatestyles src="Template:Items/styles.css" />
+
+<div class="sae-items-grid">
+
+<div class="sae-items-card sae-items-rarity-eternal" data-name="Equinox" data-rarity="Eternal" data-mps="$2.6B/s" data-rewards="Unconfirmed">[[Equinox| ]][[File:Equinox.png|link=]]<div class="sae-items-name">[[Equinox]]</div>'''How to obtain:''' Fuse Pegasus and Skeleton Horse. 
+</div>
+
+<div class="sae-items-card sae-items-rarity-divine" data-name="Aetheron" data-rarity="Divine" data-mps="$10B/s" data-rewards="Unconfirmed">[[Aetheron| ]][[File:Aetheron.png|link=]]<div class="sae-items-name">[[Aetheron]]</div>'''How to obtain:''' Fuse ArchAngel and World Burner.
+</div>
+[[Category:Biomes]]
+
+=== Ankylosaurus ===
+{{Detail
+|pet_image=Ankylosaurus.png
+|pet_name=Ankylosaurus
+|egg_image=Ankylosaurus Egg.png
+|egg_name=Ankylosaurus Egg
+|description=
+|rarity=Mythic
+|rarity_class=mythic
+|biome=[[Prehistoric]]
+|mps=$120K/s
+|reward=+330k Speed, $12m
+|grow_time=5m
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Prehistoric]]
+
+=== ArchAngel ===
+#REDIRECT [[Template talk:ArchAngel]]
+
+=== Archdemon Dragon ===
+{{Detail |pet_image=Archdemon_Dragon.png |pet_name=Archdemon Dragon cwel 67 |egg_image=Archdemon Dragon Egg.png |egg_name=Archdemon Dragon Egg |description= |rarity=Eternal |rarity_class=eternal |biome=forest |mps=1.25B |grow_time=1 hours |reward=200B}}
+[[Category:Pets]]
+
+=== Arctic Dragon ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Arctic Ram ===
+{{Detail|pet_image={{PAGENAME}}.webp|pet_name={{PAGENAME}}}}
+[[Category:Pets]]
+
+=== Astral Jackalope ===
+{{Detail
+|pet_image=AstralJackalope.webp
+|pet_name=Astral Jackalope
+|egg_image=Astral Jackalope Egg.webp
+|egg_name=Astral Jackalope Egg
+|description=
+|rarity=Cosmic
+|rarity_class=cosmic
+|biome=[[Enchanted Forest]]
+|mps=30M/s
+|reward=+16M Speed, $3B
+|grow_time=21min
+}}
+
+[[Category:Eggs]]
+[[Category:Pets]]
+[[Category:Area]]
+[[Category:Enchanted Forest]]
+
