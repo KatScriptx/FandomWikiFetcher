@@ -2,6 +2,10 @@ name: Download Fandom Wiki
 on:
   workflow_dispatch:
 
+env:
+  # 👇 PASTE YOUR WIKI HOMEPAGE LINK HERE (no /wiki/... needed, just the main domain)
+  WIKI_URL: "https://stealanegg.fandom.com"
+
 permissions:
   contents: write
 
@@ -10,22 +14,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install browser-impersonating fetcher
+        run: pip install curl_cffi
       - name: Fetch all wiki pages via MediaWiki API
         run: |
           python3 -c '
-          import urllib.request, json, os, time
+          from curl_cffi import requests
+          import json, os, time, urllib.parse
 
           os.makedirs("wiki_pages", exist_ok=True)
-          base_url = "https://fandom.com"
-          headers = {"User-Agent": "WikiStudyBot/1.0 (Personal Research)"}
+          base_url = os.environ["WIKI_URL"].rstrip("/") + "/api.php"
           
           apcontinue = ""
           all_pages = []
 
           while True:
-              url = f"{base_url}?action=query&list=allpages&aplimit=500&format=json&apcontinue={apcontinue}"
-              req = urllib.request.Request(url, headers=headers)
-              data = json.loads(urllib.request.urlopen(req).read().decode())
+              url = f"{base_url}?action=query&list=allpages&aplimit=500&format=json&apcontinue={urllib.parse.quote(apcontinue)}"
+              resp = requests.get(url, impersonate="chrome")
+              resp.raise_for_status()
+              data = resp.json()
               all_pages.extend([p["title"] for p in data["query"]["allpages"]])
               if "continue" in data:
                   apcontinue = data["continue"]["apcontinue"]
@@ -37,8 +44,9 @@ jobs:
           for i in range(0, len(all_pages), 20):
               batch = "|".join(urllib.parse.quote(t) for t in all_pages[i:i+20])
               url = f"{base_url}?action=query&prop=revisions&rvprop=content&rvslots=main&titles={batch}&format=json"
-              req = urllib.request.Request(url, headers=headers)
-              data = json.loads(urllib.request.urlopen(req).read().decode())
+              resp = requests.get(url, impersonate="chrome")
+              resp.raise_for_status()
+              data = resp.json()
               
               with open(f"wiki_pages/batch_{i//20 + 1}.txt", "w", encoding="utf-8") as f:
                   for page in data["query"]["pages"].values():
@@ -47,7 +55,7 @@ jobs:
                       if revs:
                           content = revs[0]["slots"]["main"]["*"]
                           f.write(f"=== {title} ===\n{content}\n\n")
-              time.sleep(1)
+              time.sleep(1.5)
           '
       - name: Save files to repository
         run: |
